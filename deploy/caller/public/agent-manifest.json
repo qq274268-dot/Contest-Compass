@@ -1,0 +1,28 @@
+{
+  "brand": "Contest Compass | Evidence Exchange",
+  "networks": [
+    {
+      "name": "requester",
+      "front_man": "requester",
+      "hocon": "./requester.network.json",
+      "description": "Fixed public evidence query to independent origin; confirmation before peer contact."
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://contest-compass-exchange.qq274268.workers.dev/api/ai/v1",
+    "mock": false,
+    "publisher_funded": true
+  },
+  "allowed_peers": [
+    "https://contest-compass-evidence.qq274268.workers.dev"
+  ],
+  "peer_policy": {
+    "mode": "closed"
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": false
+  }
+}

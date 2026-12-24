@@ -1,0 +1,756 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-12-24T00:48:00Z",
+  "scope": "Detached expansion preview; original catalog timestamp intentionally retained; evaluate per-rule checkedAt. Not organizer verification or applicant eligibility.",
+  "events": [
+    {
+      "id": "open-web",
+      "name": "Open Agentic Web Challenge",
+      "topic": "Agentic web · interoperability",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 10,000 cash (5,000 / 3,000 / 2,000); USD 3,000 Otari credits incl 250 employee-only; goods separate",
+        "source": "https://cognizant-agenticweb.devpost.com/rules"
+      },
+      "deadlines": [
+        {
+          "kind": "submission",
+          "utc": "2027-01-11T16:00:00Z",
+          "original": "Jan 11 2027, 08:00 PST",
+          "source": "https://cognizant-agenticweb.devpost.com/rules"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": true,
+        "teamMax": null,
+        "note": "Residence, age, conflicts and other eligibility rules apply. Sponsor/partner and affiliate employees, including any team/organization containing covered employees, qualify only for employee award (Otari credit, no cash)."
+      },
+      "aiPolicy": "limited",
+      "aiNote": "Official rules permit contracted technical assistance only when the entrant provides original ideas and creative work and owns the submission rights. This does not explicitly settle every AI-coding use. The official overview requires a human entrant to explain the video (no AI-generated explanation).",
+      "source": "https://cognizant-agenticweb.devpost.com/rules",
+      "overview": "https://cognizant-agenticweb.devpost.com/",
+      "required": [
+        "Verify legal eligibility and no conflicts; join on Devpost",
+        "Entrant creates original work from own ideas and creativity; document actual contributions, technical assistance, AI assistance and ownership.",
+        "Publish working agentic site; manifest + resolved network + runtime + interacting UI",
+        "Compare against submission-start MVP 0.2; verify public HTTPS and browser operation",
+        "Record under-two-minute browser demo, using real entrant explanation (not AI-generated), with permission for any third-party material; publicly share video on YouTube.",
+        "Provide project text and screenshots; review final rules before personally submitting"
+      ],
+      "unknown": [
+        "Confirm this specific AI-assisted development workflow meets entrant originality, ownership and technical-assistance conditions; AI coding is not given blanket permission.",
+        "Separate registration deadline not published in the rules",
+        "Human contribution / ownership / conflict checks not established",
+        "Confirm no covered employee is on entrant team: employee-category-only awards are noncash."
+      ],
+      "fit": "Best direct fit for portable rule-evidence agent."
+    },
+    {
+      "id": "forge",
+      "name": "ForgeHacks December 2026",
+      "topic": "Student AI hackathon",
+      "cash": {
+        "status": "unknown",
+        "amount": "Most rewards are credits/licenses; cash not verified",
+        "source": "https://forgehacks-december-2026.devpost.com/rules"
+      },
+      "deadlines": [
+        {
+          "kind": "submission",
+          "utc": "2026-12-27T17:00:00Z",
+          "original": "Dec 27 2026, 12:00 EST",
+          "source": "https://forgehacks-december-2026.devpost.com/rules"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": true,
+        "legalAgeRequired": false,
+        "teamMax": 4,
+        "note": "Current student worldwide where lawful; 13 or locally required consent age; under 18 requires guardian permission; exclusions for organizers, judges, mentors and immediate family."
+      },
+      "aiPolicy": "allowed",
+      "aiNote": "AI coding assistants are explicitly permitted; event-period creation, originality, team attribution and public or organizer-accessible code required.",
+      "source": "https://forgehacks-december-2026.devpost.com/rules",
+      "required": [
+        "Verify student and consent/age eligibility, team size and exclusions",
+        "Choose track and build substantially during event, disclose any prior work",
+        "List all team members; one submission per team",
+        "Provide source for organizer review and project demo; re-read exact requirements",
+        "Review and submit personally"
+      ],
+      "unknown": [
+        "Exact cash prize not confirmed",
+        "Complete track-specific requirements and submission fields need recheck"
+      ],
+      "fit": "AI coding is explicitly allowed, but the cash goal is unconfirmed."
+    },
+    {
+      "id": "future",
+      "name": "Future AGI Hacks",
+      "topic": "Evaluation · reliable agents",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 5,000 total cash pool",
+        "source": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": "2026-12-31T18:29:00Z",
+          "original": "Dec 31 2026, 23:59 IST",
+          "source": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-01-07T18:29:00Z",
+          "original": "Jan 7 2027, 23:59 IST",
+          "source": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": false,
+        "teamMax": 4,
+        "note": "Online and global; students, developers, professionals and founders. General page does not establish all legal and account requirements."
+      },
+      "aiPolicy": "unknown",
+      "aiNote": "AI agent development is central; contestant use of AI coding assistance not explicitly addressed on the checked page.",
+      "source": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "required": [
+        "Choose one of six problem statements; inspect the full participant guide",
+        "Register team of 1–4 before registration closes",
+        "Demonstrate actual use of Future AGI to evaluate, guard or observe the agent",
+        "Save reproducible evaluation evidence and prepare walkthrough for mentoring/finals",
+        "Review official dashboard submission fields; personally submit"
+      ],
+      "unknown": [
+        "AI coding-assistance rule not confirmed",
+        "Track PDF and exact submission fields need review",
+        "Individual prize allocation not published on checked page"
+      ],
+      "fit": "Strong technical fit if required Future AGI integration is approved and validated."
+    },
+    {
+      "id": "modelscope",
+      "name": "魔搭 AI 公开赛 2027",
+      "topic": "Open source · research tracks",
+      "cash": {
+        "status": "confirmed",
+        "amount": "Cash pool announced; exact amount not confirmed",
+        "source": "https://yinchao-ms-aiht2027.ms.show/"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": "2027-01-10T10:00:00Z",
+          "original": "2027年1月10日 18:00 北京时间",
+          "source": "https://yinchao-ms-aiht2027.ms.show/"
+        },
+        {
+          "kind": "submission",
+          "utc": null,
+          "original": "2027年3月上旬（具体时刻待核实）",
+          "source": "https://yinchao-ms-aiht2027.ms.show/"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": false,
+        "teamMax": 3,
+        "note": "Global open-source builders; no general education restriction. Certain school-specific portals and tracks impose extra requirements."
+      },
+      "aiPolicy": "unknown",
+      "aiNote": "Track-level AI assistance and compute rules require review; team members are expected to contribute deeply.",
+      "source": "https://yinchao-ms-aiht2027.ms.show/",
+      "overview": "https://modelscope.cn/active/AIHT2027",
+      "required": [
+        "Select specific topic and inspect its restrictions, compute and test baseline",
+        "Team of 1–3; verify any school-specific or track-specific requirement",
+        "Prepare runnable open-source code, tests, reproducibility instructions and actual experiments",
+        "Publish to ModelScope and GitHub with cross-links, except specified upstream-fork rules",
+        "Review exact submission date/format and prepare personal final defense"
+      ],
+      "unknown": [
+        "Exact submission timestamp and prize allocation unconfirmed",
+        "AI-assisted contribution restrictions vary by track and must be read",
+        "Track availability and project fit not yet checked"
+      ],
+      "fit": "Long-horizon technical research option; do not treat as automatically eligible."
+    },
+    {
+      "id": "twilio-voice-2027",
+      "name": "Twilio Voice AI Hackathon",
+      "topic": "Real-time voice agents",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 30,000 cash; two tracks each 7,500 / 3,000; six awards of 1,500",
+        "source": "https://twilio.devpost.com/rules"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": "2027-01-26T01:00:00Z",
+          "original": "Jan 25 2027, 17:00 PST",
+          "source": "https://twilio.devpost.com/rules"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-01-26T01:00:00Z",
+          "original": "Jan 25 2027, 17:00 PST",
+          "source": "https://twilio.devpost.com/rules"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": true,
+        "teamMax": null,
+        "note": "Legal residence and exclusions apply; Brazil, Quebec, Russia, Crimea, Cuba, Iran and North Korea expressly excluded; conflict rules. Twilio account must meet service conditions."
+      },
+      "aiPolicy": "limited",
+      "aiNote": "Rules permit outside technical assistance only with entrant-originated work and ideas and complete rights; AI coding permission not expressly settled.",
+      "source": "https://twilio.devpost.com/rules",
+      "overview": "https://twilio.devpost.com/",
+      "required": [
+        "Build working phone-based AI using eligible Twilio voice products",
+        "Public open-source repo; project description and live call demonstration",
+        "Provide judge access and testing call number or hosted trigger; English or translation"
+      ],
+      "unknown": [
+        "Verify actual phone/service availability and credits; no purchases authorized.",
+        "Confirm permitted AI assistance and entrant contribution.",
+        "Recheck numeric team limit and all service terms.",
+        "ai-assistance: Rules permit outside technical assistance only with entrant-originated work and ideas and complete rights; AI coding permission not expressly settled.",
+        "team-limit: No numeric team cap established from checked eligibility rules.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "pico-space-2027",
+      "name": "PICO Space Program",
+      "topic": "XR/spatial AI development",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 66,000 cash; largest Native Spatial SDK new-project prize USD 10,000",
+        "source": "https://pico-space-program.devpost.com/rules"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": "2027-02-01T20:00:00Z",
+          "original": "Feb 1 2027, 12:00 PST",
+          "source": "https://pico-space-program.devpost.com/rules"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-02-01T20:00:00Z",
+          "original": "Feb 1 2027, 12:00 PST",
+          "source": "https://pico-space-program.devpost.com/rules"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": true,
+        "teamMax": null,
+        "note": "Cash/solo/representative eligibility only legal residents US, Canada excluding Quebec, EU/EEA, UK, Switzerland, Türkiye and listed European states. Mainland China not included. Noneligible team members may contribute with eligible representative but cannot receive cash/travel."
+      },
+      "aiPolicy": "allowed",
+      "aiNote": "AI coding explicitly encouraged, required for two agent/model award categories; entrant accountable, tools/models disclosed; automated bulk submissions forbidden.",
+      "source": "https://pico-space-program.devpost.com/rules",
+      "overview": "https://pico-space-program.devpost.com/",
+      "required": [
+        "Run spatial project on PICO platform or emulator",
+        "Choose SDK or Unity/other allowed engine; disclose AI tools and relevant build evidence",
+        "For headset prizes supply deployed project and public GitHub repo; other awards have distinct requirements"
+      ],
+      "unknown": [
+        "Restricted individual cash eligibility by legal residence; do not infer eligibility from a team invitation.",
+        "Check target hardware/emulator and prize-specific requirements.",
+        "team-limit: No numeric team cap established; representative/submission limits separate.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "cloud9-jetbrains-2027",
+      "name": "Cloud9 x JetBrains: Sky's The Limit",
+      "topic": "Esports and developer tooling",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 25,000 cash across categories and bonus; travel benefits separate",
+        "source": "https://cloud9.devpost.com/rules"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": "2027-01-12T19:00:00Z",
+          "original": "Jan 12 2027, 11:00 PST",
+          "source": "https://cloud9.devpost.com/rules"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-01-12T19:00:00Z",
+          "original": "Jan 12 2027, 11:00 PST",
+          "source": "https://cloud9.devpost.com/rules"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": true,
+        "teamMax": null,
+        "note": "Legal residence and conflicts apply; usual excluded countries/territories listed. Use at least one qualifying JetBrains tool; student IDE licence cannot activate provided AI Ultimate offer."
+      },
+      "aiPolicy": "allowed",
+      "aiNote": "JetBrains AI coding tools explicitly feature in accepted workflows and bonus. Entrant originality, rights, tool licences and technical-assistance limits apply.",
+      "source": "https://cloud9.devpost.com/rules",
+      "overview": "https://cloud9.devpost.com/",
+      "required": [
+        "Create/update qualifying esports-related project using JetBrains tool",
+        "Public open-source repository and text describing actual required technology use",
+        "Show functional demo and meet category-specific rules"
+      ],
+      "unknown": [
+        "Recheck category-specific requirements and licence access.",
+        "Verify jurisdiction, original contribution and any conflicts.",
+        "team-limit: No numeric team maximum established in checked eligibility rules.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "cosmo-2027",
+      "name": "Cosmo Hacks 2026",
+      "topic": "Student/community applications",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 1,700 cash: 1,400 division awards + 300 GradBuddy; sponsor benefits separate",
+        "source": "https://cosmohacks.devpost.com/"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": "2027-01-18T22:00:00Z",
+          "original": "Jan 18 2027, 16:00 CST (UTC-6)",
+          "source": "https://cosmohacks.devpost.com/"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-01-18T22:00:00Z",
+          "original": "Jan 18 2027, 16:00 CST (UTC-6)",
+          "source": "https://cosmohacks.devpost.com/rules"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": true,
+        "legalAgeRequired": false,
+        "teamMax": 4,
+        "note": "Only students in matching divisions; theme student/community life, original event-period work; update division/country and join event Discord to establish prize eligibility."
+      },
+      "aiPolicy": "allowed",
+      "aiNote": "AI development tools allowed; students must understand and explain their use and disclose it.",
+      "source": "https://cosmohacks.devpost.com/rules",
+      "overview": "https://cosmohacks.devpost.com/",
+      "required": [
+        "Build during event window and credit external components",
+        "Public GitHub repository",
+        "2–3 minute project demonstration video; disclose AI use and accurately explain the work"
+      ],
+      "unknown": [
+        "Confirm organizer exclusions and age/guardian details as applicable.",
+        "College+ division is available; theme and attendance bonus rules matter.",
+        "age-policy: Minimum age 13 explicitly stated; guardian and other local age rules not established.",
+        "presentation: A short demo explaining how team built and used AI is required; AI-generated narration itself not settled."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "machine-age-2027",
+      "name": "MACHINE AGE",
+      "topic": "General AI, agents and research",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 10,000 cash: 5,000 / 3,000 / 2,000; potential extras unconfirmed",
+        "source": "https://machineage.devpost.com/"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": null,
+          "original": "No distinct registration cutoff stated",
+          "source": "https://machineage.devpost.com/"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-03-31T21:00:00Z",
+          "original": "Mar 31 2027, 17:00 EDT",
+          "source": "https://machineage.devpost.com/details/dates"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": false,
+        "teamMax": 5,
+        "note": "Worldwide advertised, but badge excludes professional organizations and says students only while detailed body says everyone. Clarify category and local age before entry. Substantial new work in competition period required."
+      },
+      "aiPolicy": "allowed",
+      "aiNote": "Rules allow AI models and development tools; original contributions, event-period meaningful development, licensing and rights still required.",
+      "source": "https://machineage.devpost.com/rules",
+      "overview": "https://machineage.devpost.com/",
+      "required": [
+        "Build original functional AI project during 90-day window",
+        "Working link and 2–5 minute demonstration",
+        "Source repository, technical documentation and truthful team roles"
+      ],
+      "unknown": [
+        "Verify eligibility badge/body contradiction with organizer.",
+        "Registration exact cutoff unverified; no new work can count before competition unless allowed foundation.",
+        "registration-deadline: No distinct registration cutoff stated. Recheck before entry.",
+        "student-policy: Overview participation badge says students only, while body and rules allow participants worldwide including professionals. Treat student restriction as unresolved.",
+        "age-policy: Rules say 18+ or lawful guardian consent; overview says local majority. Do not assume minor eligibility.",
+        "entry-restrictions: Eligibility conflict remains unresolved; not a recommendation for nonstudents.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "developerweek-2027",
+      "name": "DeveloperWeek 2027 Hackathon",
+      "topic": "Open innovation and sponsor challenges",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 13,000 cash advertised in Devpost sponsor slots; main grand prize noncash; details pending",
+        "source": "https://developerweek-2027-hackathon.devpost.com/"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": null,
+          "original": "Before Jan 25 2027 kickoff; exact registration cutoff not published",
+          "source": "https://developerweek-2027-hackathon.devpost.com/"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-02-11T18:00:00Z",
+          "original": "Feb 11 2027, 10:00 PST",
+          "source": "https://docs.google.com/document/d/e/2PACX-1vTczA7eXTZP2fhHCfBAoOO-YGiq5zDNg9XO7OtEp-zm29tjG4beMWKoE9MBq6MkmJkydl3vSehtwofL/pub"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": true,
+        "teamMax": 5,
+        "note": "International remote and in-person event; dual pre-registration. Build from scratch. Sponsor-specific conditions not all released; finalist presentations may involve onsite or video arrangements."
+      },
+      "aiPolicy": "unknown",
+      "aiNote": "No general AI development permission established from organizer rules/instructions; individual sponsor rules may differ.",
+      "source": "https://developerweek-2027-hackathon.devpost.com/rules",
+      "overview": "https://developerweek-2027-hackathon.devpost.com/",
+      "required": [
+        "Register all actual team members",
+        "Submit newly built app with project story, video and participant roles",
+        "Select sponsor challenge(s); each may add conditions; finalise through Devpost by cutoff"
+      ],
+      "unknown": [
+        "Confirm both registration forms, actual AI policy and released sponsor challenge specifications.",
+        "Cash only on sponsor awards; grand prize is noncash.",
+        "registration-deadline: Pre-registration on Devpost and Eventbrite required; do not infer exact last available time.",
+        "cash-prize: Sponsor prizes show cash amounts, but exact challenges remain January placeholders; overall award includes goods/passes.",
+        "ai-assistance: No general AI development permission established from organizer rules/instructions; individual sponsor rules may differ.",
+        "age-policy: Rules specify 18+; overview additionally states local majority; use both checks.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "united-hacks-v8",
+      "name": "United Hacks V8",
+      "topic": "Student coding and presentation",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 5,700 listed category + sponsor cash; USD 18,700 badge overstates actual cash",
+        "source": "https://unitedhacksv8.devpost.com/"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": null,
+          "original": "No distinct registration cutoff stated",
+          "source": "https://unitedhacksv8.devpost.com/"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-01-10T17:00:00Z",
+          "original": "Jan 10 2027, 12:00 EST",
+          "source": "https://unitedhacksv8.devpost.com/"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": true,
+        "legalAgeRequired": false,
+        "teamMax": 4,
+        "note": "Student-only international online event; original new event-period code, no reuse of other contest entries, English submission, Discord and MLH conduct requirements."
+      },
+      "aiPolicy": "unknown",
+      "aiNote": "No AI coding policy established. Code from before event not permitted; all work must be original.",
+      "source": "https://unitedhacksv8.devpost.com/rules",
+      "overview": "https://unitedhacksv8.devpost.com/",
+      "required": [
+        "Build original new project after opening",
+        "Public code repository, 2–5 minute demo, English written explanation",
+        "Record real members; optional live demo; no prior contest reuse"
+      ],
+      "unknown": [
+        "Distinguish actual listed cash and advertised noncash benefits.",
+        "Confirm AI policy and sponsor-track payout requirements.",
+        "registration-deadline: No distinct registration cutoff stated. Recheck before entry.",
+        "cash-prize: Four General/Theme awards total $700 plus Decree $5,000; participant $13 is explicitly noncash. Cash terms of sponsor track incomplete.",
+        "ai-assistance: No AI coding policy established. Code from before event not permitted; all work must be original.",
+        "age-policy: Rules say over 13; overview badge says 13+. Exact threshold and guardian requirements unresolved.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "hackrise-2027",
+      "name": "HACKRISE '26",
+      "topic": "Student ML/AI and web prototypes",
+      "cash": {
+        "status": "confirmed",
+        "amount": "INR 1,000 cash, one award; certificate separate",
+        "source": "https://hackrise-26.devpost.com/"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": null,
+          "original": "No distinct registration cutoff stated",
+          "source": "https://hackrise-26.devpost.com/"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-01-31T11:30:00Z",
+          "original": "Jan 31 2027, 17:00 IST",
+          "source": "https://hackrise-26.devpost.com/rules"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": true,
+        "legalAgeRequired": true,
+        "teamMax": null,
+        "note": "College student badge and team-size contradiction. Rules require original event-period major development and theme alignment; country exclusions in header."
+      },
+      "aiPolicy": "allowed",
+      "aiNote": "AI tools permitted if participant understands and explains implementation; originality remains required.",
+      "source": "https://hackrise-26.devpost.com/rules",
+      "overview": "https://hackrise-26.devpost.com/",
+      "required": [
+        "Provide original prototype, source link and team details",
+        "Explain problem and project, technology/AI used, slide deck and demo video",
+        "Understand implementation and submit within cutoff"
+      ],
+      "unknown": [
+        "Resolve team-size conflict before eligibility judgment.",
+        "Small cash amount relative to other opportunities; no separate registration deadline verified.",
+        "registration-deadline: No distinct registration cutoff stated. Recheck before entry.",
+        "student-policy: Overview badge specifies college students only; rules do not restate student restriction.",
+        "age-policy: Overview specifies local legal majority; no further age rule in body.",
+        "team-limit: Overview requires 2–3 people; rules permit solo or 2–4. Numeric team cap is conflicting, not verified.",
+        "entry-restrictions: Do not assume solo registration works; organizer must resolve team-size discrepancy.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "mozilla-speaking-2027",
+      "name": "Speaking Fast and Slow",
+      "topic": "Speech ML and signal processing",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 10,000 cash: 5,000 / 3,000 / 2,000",
+        "source": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": null,
+          "original": "Register during competition period; exact separate cutoff not stated",
+          "source": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-01-19T23:59:00Z",
+          "original": "Jan 19 2027, 23:59 UTC",
+          "source": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": true,
+        "teamMax": null,
+        "note": "One account/person, one team; sanctions/residence rules and conflict exclusions. Russian Federation participants not eligible for prize. External training data needs redistribution rights and publication on MDC."
+      },
+      "aiPolicy": "limited",
+      "aiNote": "Public licensed model weights allowed only with local execution; do not send competition data to hosted model APIs. Unqualified AI coding permission not established.",
+      "source": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "overview": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "required": [
+        "Build local system and package processed test data per official format",
+        "Select one final submission",
+        "Finalists provide reproducible code, weights, configurations and dependencies; MPL winner licence; publish external training data on MDC"
+      ],
+      "unknown": [
+        "Verify territorial/age/conflict and rights; no data uploaded to hosted models.",
+        "Read task-specific data permissions before any model use.",
+        "registration-deadline: Individual registration must precede team participation and data access; no distinct cutoff found.",
+        "ai-assistance: Public licensed model weights allowed only with local execution; do not send competition data to hosted model APIs. Unqualified AI coding permission not established.",
+        "team-limit: Team collaboration allowed; no numeric maximum found.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "nasa-data-discovery-2027",
+      "name": "NASA Data to Discovery",
+      "topic": "Data-science research proposals",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 380,000 across all phases; Phase 1 150,000, up to ten winners; subsequent participation required",
+        "source": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": null,
+          "original": "Register within competition period; no separate cutoff stated",
+          "source": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/"
+        },
+        {
+          "kind": "submission",
+          "utc": "2027-02-23T23:59:00Z",
+          "original": "Feb 23 2027, 23:59 UTC (Phase 1)",
+          "source": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": true,
+        "teamMax": null,
+        "note": "Individual cash requires US citizen/permanent resident aged 18+, teams US citizen/permanent resident lead; qualifying FAR foreign team members under specific US-affiliation conditions cannot receive sponsor cash. Federal entities/employees excluded from cash; sanctions and conflicts apply."
+      },
+      "aiPolicy": "limited",
+      "aiNote": "External models require publicly available licensed weights and local execution; competition data must not go to third-party hosted model/services unless expressly authorized. AI writing policy not settled.",
+      "source": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "overview": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "required": [
+        "Submit original proposal via chosen official track; optional midpoint review",
+        "If selected, carry out research phases and supply reproducible analysis/code/data/manuscript",
+        "Follow data licensing/rights and documentation requirements"
+      ],
+      "unknown": [
+        "Prize eligibility is US citizenship/permanent residence restricted; no inference from broad research participation.",
+        "Later phase eligibility by selection and reproducibility; not all prize money available at Phase1.",
+        "registration-deadline: Registration required; distinct last registration time unconfirmed.",
+        "ai-assistance: External models require publicly available licensed weights and local execution; competition data must not go to third-party hosted model/services unless expressly authorized. AI writing policy not settled.",
+        "team-limit: Teams allowed; no numeric team maximum confirmed.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "social-science-predictions-2027",
+      "name": "AI & Social Science Prediction League",
+      "topic": "Probabilistic forecasting and AI evaluation",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 500,000 total; round and overall cash, recognition-only awards separate",
+        "source": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": null,
+          "original": "Registration available; initial forecasts lock Mar 1; later-round entry possible",
+          "source": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/"
+        },
+        {
+          "kind": "submission",
+          "utc": null,
+          "original": "First lock Mar 1 2027 23:59:59 UTC; ultimate cutoff not yet established",
+          "source": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": true,
+        "teamMax": null,
+        "note": "No authors of prediction-set trials; organizer/staff conflicts, lawful residency and sanctions; one account/team. Do not seek unreleased RCT results, including automated search; hosted-data use rules differ by division."
+      },
+      "aiPolicy": "allowed",
+      "aiNote": "Open division allows hosted models/data subject to service/privacy rules. Reproducible division offline inference; AI coding/debugging permitted but not hosted processing of data; no result leakage.",
+      "source": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "overview": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "required": [
+        "Register and choose Open or Reproducible division",
+        "Submit full initial forecasts at first lock to qualify for overall prizes",
+        "Open winners provide methods summary; reproducible finalists provide rerunnable container/data/models and MIT/Apache-licensed own work"
+      ],
+      "unknown": [
+        "Explicit anti-leakage restrictions for automated agents; never look up unreleased outcomes.",
+        "Confirm full schedule when submissions open, and division-specific provider/data rules.",
+        "registration-deadline: Registration is open; submission opening scheduled late January, and later entry can qualify for round prizes only.",
+        "submission-deadline: Mar 1 is required for overall awards, not a universal final deadline. Use separate milestone; do not mark later-round eligibility closed.",
+        "team-limit: Team allowed; one participant/team; no numeric team cap verified.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    },
+    {
+      "id": "qnx-global-2026",
+      "name": "QNX Global Hackathon",
+      "topic": "RTOS and embedded engineering",
+      "cash": {
+        "status": "confirmed",
+        "amount": "USD 50,000 cash; event closed to new submissions",
+        "source": "https://qnx.devpost.com/"
+      },
+      "deadlines": [
+        {
+          "kind": "registration",
+          "utc": "2026-12-15T19:00:00Z",
+          "original": "Dec 15 2026, 14:00 EST",
+          "source": "https://qnx.devpost.com/rules"
+        },
+        {
+          "kind": "submission",
+          "utc": "2026-12-15T19:00:00Z",
+          "original": "Dec 15 2026, 14:00 EST",
+          "source": "https://qnx.devpost.com/details/dates"
+        }
+      ],
+      "eligibility": {
+        "studentRequired": false,
+        "legalAgeRequired": true,
+        "teamMax": null,
+        "note": "Entry period ended; age/residence/conflict exclusions. Underlying project must target QNX 8.0. January 15–29 is judging/public voting."
+      },
+      "aiPolicy": "unknown",
+      "aiNote": "Specific AI development policy not established in this closed-event screening.",
+      "source": "https://qnx.devpost.com/rules",
+      "overview": "https://qnx.devpost.com/",
+      "required": [
+        "Historical requirement: QNX-targeted project or host tool",
+        "Historic submission now closed; do not attempt registration or submission"
+      ],
+      "unknown": [
+        "CLOSED: do not offer as current or upcoming submission.",
+        "Public header Jan 15–29 describes judging/voting only.",
+        "ai-assistance: Specific AI development policy not established in this closed-event screening.",
+        "age-policy: Rules specify 18+, overview legal majority; apply both where relevant.",
+        "team-limit: No numeric maximum established from checked rules.",
+        "presentation: No specific AI-presenter rule established. Entrant must not misrepresent contribution."
+      ],
+      "fit": "Independent public evidence only; no individual eligibility or award claim."
+    }
+  ]
+}

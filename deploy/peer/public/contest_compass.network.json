@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "description": "Independent evidence network; read a specific event source receipt through specialist."
+  },
+  "llm_config": {
+    "model_name": "@cf/openai/gpt-oss-20b"
+  },
+  "max_steps": 2,
+  "tools": [
+    {
+      "name": "evidence_desk",
+      "function": {
+        "description": "Delegate a single public evidence query to compliance specialist.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "instructions": "Delegate a single public evidence query to compliance specialist. Use the single supplied read-only tool. Preserve exact CC-EVIDENCE/1 request, event ID and digest. Never transmit private data. Summaries are advisory; no organizer approval.",
+      "max_steps": 2,
+      "tools": [
+        "compliance_review"
+      ]
+    },
+    {
+      "name": "compliance_review",
+      "function": {
+        "description": "Read exact selected event rule receipt and version.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "request": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "instructions": "Read exact selected event rule receipt and version. Use the single supplied read-only tool. Preserve exact CC-EVIDENCE/1 request, event ID and digest. Never transmit private data. Summaries are advisory; no organizer approval.",
+      "max_steps": 2,
+      "tools": [
+        "website_read_rule_evidence"
+      ]
+    },
+    {
+      "name": "website_read_rule_evidence",
+      "toolbox": "website_read_rule_evidence"
+    },
+    {
+      "name": "website_list_contests",
+      "toolbox": "website_list_contests"
+    },
+    {
+      "name": "website_inspect_contest",
+      "toolbox": "website_inspect_contest"
+    },
+    {
+      "name": "website_preview_checklist",
+      "toolbox": "website_preview_checklist"
+    },
+    {
+      "name": "website_get_evidence_index",
+      "toolbox": "website_get_evidence_index"
+    }
+  ]
+}

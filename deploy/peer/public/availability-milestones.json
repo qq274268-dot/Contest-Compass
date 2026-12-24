@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-24T01:33:27Z",
+  "events": [
+    {
+      "id": "twilio-voice-2027",
+      "availabilityAsReviewed": "open",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://twilio.devpost.com/rules"
+    },
+    {
+      "id": "pico-space-2027",
+      "availabilityAsReviewed": "open",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://pico-space-program.devpost.com/rules"
+    },
+    {
+      "id": "cloud9-jetbrains-2027",
+      "availabilityAsReviewed": "open",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://cloud9.devpost.com/rules"
+    },
+    {
+      "id": "cosmo-2027",
+      "availabilityAsReviewed": "open",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://cosmohacks.devpost.com/rules"
+    },
+    {
+      "id": "machine-age-2027",
+      "availabilityAsReviewed": "upcoming",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://machineage.devpost.com/details/dates"
+    },
+    {
+      "id": "developerweek-2027",
+      "availabilityAsReviewed": "upcoming",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://docs.google.com/document/d/e/2PACX-1vTczA7eXTZP2fhHCfBAoOO-YGiq5zDNg9XO7OtEp-zm29tjG4beMWKoE9MBq6MkmJkydl3vSehtwofL/pub"
+    },
+    {
+      "id": "united-hacks-v8",
+      "availabilityAsReviewed": "upcoming",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://unitedhacksv8.devpost.com/"
+    },
+    {
+      "id": "hackrise-2027",
+      "availabilityAsReviewed": "open",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://hackrise-26.devpost.com/rules"
+    },
+    {
+      "id": "mozilla-speaking-2027",
+      "availabilityAsReviewed": "open",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/"
+    },
+    {
+      "id": "nasa-data-discovery-2027",
+      "availabilityAsReviewed": "open",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/"
+    },
+    {
+      "id": "social-science-predictions-2027",
+      "availabilityAsReviewed": "upcoming",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/"
+    },
+    {
+      "id": "qnx-global-2026",
+      "availabilityAsReviewed": "closed",
+      "checkedAt": "2026-12-24T01:33:27Z",
+      "notConfirmedFit": true,
+      "sourceUrl": "https://qnx.devpost.com/details/dates"
+    }
+  ],
+  "milestones": [
+    {
+      "kind": "optional-midpoint",
+      "utc": "2027-01-11T23:59:00Z",
+      "note": "Optional proposal-feedback milestone, not mandatory entry.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "eventId": "nasa-data-discovery-2027",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "kind": "overall-first-lock",
+      "utc": "2027-03-01T23:59:59Z",
+      "note": "Required for overall awards; later entrants may compete in rounds only.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "eventId": "social-science-predictions-2027",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "kind": "submission-opens",
+      "utc": null,
+      "original": "late Jan 2027",
+      "note": "No exact day/time published.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "eventId": "social-science-predictions-2027",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "kind": "judging-start",
+      "utc": "2027-01-15T15:00:00Z",
+      "note": "Not a submission opening.",
+      "sourceUrl": "https://qnx.devpost.com/details/dates",
+      "eventId": "qnx-global-2026",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "kind": "judging-end",
+      "utc": "2027-01-29T22:00:00Z",
+      "note": "Not a submission deadline.",
+      "sourceUrl": "https://qnx.devpost.com/details/dates",
+      "eventId": "qnx-global-2026",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    }
+  ]
+}

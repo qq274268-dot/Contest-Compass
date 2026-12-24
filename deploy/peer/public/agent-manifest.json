@@ -1,0 +1,79 @@
+{
+  "brand": "Contest Compass | Evidence Registry",
+  "networks": [
+    {
+      "name": "contest_compass",
+      "front_man": "evidence_desk",
+      "hocon": "./contest_compass.network.json",
+      "description": "Read public reviewed contest evidence with narrow two-agent hosted mode; no submissions.",
+      "tags": [
+        "competition research",
+        "evidence",
+        "privacy"
+      ],
+      "sample_queries": [
+        "Choose a known event in the exchange workbench to request its current published evidence."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://contest-compass-exchange.qq274268.workers.dev/api/ai/v1",
+    "mock": false,
+    "publisher_funded": true
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "No outbound peer calls. Only stateless public reads are exported to inbound callers."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "contest_compass",
+    "front_man": "evidence_desk",
+    "available": false,
+    "reason": "Static browser bundle; public MCP facade is not offered."
+  },
+  "theme": {
+    "primary": "#176157"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "contest_compass",
+        "front_man": "evidence_desk",
+        "aliases": [
+          "contest_compass",
+          "evidence_desk"
+        ],
+        "url": "contest_compass"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": false,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false,
+    "publisher_funded": true
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "list_contests",
+      "inspect_contest",
+      "preview_checklist",
+      "get_evidence_index",
+      "read_rule_evidence"
+    ]
+  }
+}

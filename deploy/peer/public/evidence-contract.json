@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "contractId": "contest-compass/evidence/v1",
+  "publisher": {
+    "name": "Contest Compass independent evidence workbench",
+    "relationship": "No affiliation with any competition organizer; source links identify the authoritative original pages"
+  },
+  "transport": {
+    "protocol": "nsdeploy-actions-v1",
+    "network": "contest_compass",
+    "manifest": "./agent-manifest.json",
+    "bridge": "./bridge/action-bridge.html",
+    "effect": "read only"
+  },
+  "identity": {
+    "recordKey": [
+      "eventId",
+      "ruleId"
+    ],
+    "digest": "SHA-256 of exact UTF-8 rules-ledger.json file bytes",
+    "versionChange": "MATCH means exact digest match; UNKNOWN_PRIOR_VERSION means caller hash differs, no assertion of a semantic rule change",
+    "baselineId": "official-2026-12-24-v05"
+  },
+  "publicFiles": {
+    "ledger": "./rules-ledger.json",
+    "rulesScope": "manually reviewed official public sources only; never visitor-local proposed updates",
+    "catalog": "./catalog.json",
+    "sourceAudit": "./source-audit.json",
+    "milestones": "./availability-milestones.json"
+  },
+  "authoritativeSourceHierarchy": [
+    {
+      "rank": 3,
+      "kind": "official-rules"
+    },
+    {
+      "rank": 2,
+      "kind": "official-overview or organizer-event-page"
+    },
+    {
+      "rank": 1,
+      "kind": "organizer-landing"
+    }
+  ],
+  "ruleStates": {
+    "verified": "explicit source-backed claim at checkedAt, not official approval",
+    "partial": "source supports some of the claim; material detail still missing",
+    "unknown": "a value was not verified; do not infer eligibility or availability",
+    "fresh": "checked less than 24h ago on device clock",
+    "stale": "24h or more since source check",
+    "future-dated": "device clock precedes source check by more than 60 seconds"
+  },
+  "tools": [
+    {
+      "name": "get_evidence_index",
+      "input": {
+        "knownDigest": "optional lowercase 64-hex SHA-256"
+      },
+      "outputKind": "contest-compass-evidence-index"
+    },
+    {
+      "name": "read_rule_evidence",
+      "input": {
+        "id": "required known eventId",
+        "knownDigest": "optional lowercase 64-hex SHA-256"
+      },
+      "outputKind": "contest-compass-evidence-receipt"
+    }
+  ],
+  "machineReceipts": {
+    "public": "contest-compass-evidence-receipt",
+    "preview": "contest-compass-diff-preview",
+    "privateLocal": "contest-compass-diff-receipt; explicitly unverified/user approved or synthetic replay; not visible through public bridge"
+  },
+  "importPolicy": {
+    "format": "contest-compass-rule-update",
+    "available": "local file only, current tab; max 32768 bytes, max 16 distinct stable rule IDs",
+    "source": "exact known organizer URL; no URL requests from import, no executable text",
+    "trust": "input source identity and check date are asserted, not independently verified; even locally acknowledged proposals cannot replace public baseline",
+    "replay": "explicit synthetic example only and never an actual change"
+  },
+  "privacy": "No user profile, import content, credentials or real registration/submission capability is shared. Imported paraphrases are display/export data only, never passed to any model.",
+  "publisherFundedMode": {
+    "model": "@cf/openai/gpt-oss-20b",
+    "scope": "fixed event ID, public evidence only; advisory output; no visitor keys; subject to daily allowance; deterministic workbench always available"
+  }
+}

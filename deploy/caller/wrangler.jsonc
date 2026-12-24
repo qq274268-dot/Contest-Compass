@@ -1,0 +1,39 @@
+{
+  "name": "contest-compass-exchange",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-24",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/ai/*"
+    ],
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "BUDGET",
+        "class_name": "BudgetGate"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "BudgetGate"
+      ]
+    }
+  ],
+  "vars": {
+    "AI_ENABLED": "false",
+    "AI_PROVIDER": "openai",
+    "OPENAI_CREDIT_APPROVED": "false"
+  }
+}

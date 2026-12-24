@@ -1,0 +1,1887 @@
+{
+  "schemaVersion": 1,
+  "kind": "contest-compass-public-evidence",
+  "baselineId": "official-2026-12-24-v05",
+  "records": [
+    {
+      "eventId": "open-web",
+      "ruleId": "registration-deadline",
+      "state": "unknown",
+      "claim": {
+        "utc": null,
+        "original": "No separate timestamp confirmed"
+      },
+      "paraphrase": "Registration: No separate timestamp confirmed. Exact UTC not confirmed.",
+      "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:40Z"
+    },
+    {
+      "eventId": "open-web",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-11T16:00:00Z",
+        "original": "Jan 11 2027, 08:00 PST"
+      },
+      "paraphrase": "Submission: Jan 11 2027, 08:00 PST. Exact UTC 2027-01-11T16:00:00Z.",
+      "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:40Z"
+    },
+    {
+      "eventId": "open-web",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 10,000 cash (5,000 / 3,000 / 2,000); USD 3,000 Otari credits incl 250 employee-only; goods separate"
+      },
+      "paraphrase": "WWAW headline USD 13,000 combines money and Otari credits. Devpost §8 specifies 5,000/3,000/2,000 cash plus 1,500/750/500 credit; employee-only award is 250 credit, no cash. Other gear separate.",
+      "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:42:00Z"
+    },
+    {
+      "eventId": "open-web",
+      "ruleId": "ai-assistance",
+      "state": "partial",
+      "claim": {
+        "policy": "conditional"
+      },
+      "paraphrase": "Official rules permit contracted technical assistance only when the entrant provides original ideas and creative work and owns the submission rights. This does not explicitly settle every AI-coding use. The official overview requires a human entrant to explain the video (no AI-generated explanation).",
+      "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:40Z"
+    },
+    {
+      "eventId": "open-web",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "Eligible individuals are not limited to students; age, territory and exceptions remain.",
+      "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:40Z"
+    },
+    {
+      "eventId": "open-web",
+      "ruleId": "age-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "majority"
+      },
+      "paraphrase": "Entrants must meet the age of majority where they reside.",
+      "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:40Z"
+    },
+    {
+      "eventId": "open-web",
+      "ruleId": "team-limit",
+      "state": "unknown",
+      "claim": {
+        "max": null
+      },
+      "paraphrase": "No universal numeric team limit located in checked rules.",
+      "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:40Z"
+    },
+    {
+      "eventId": "open-web",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "Residence, age, conflicts and other eligibility rules apply. Sponsor/partner and affiliate employees, including any team/organization containing covered employees, qualify only for employee award (Otari credit, no cash)."
+      },
+      "paraphrase": "Residence, age, conflicts and other eligibility rules apply. Sponsor/partner and affiliate employees, including any team/organization containing covered employees, qualify only for employee award (Otari credit, no cash).",
+      "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:42:00Z"
+    },
+    {
+      "eventId": "open-web",
+      "ruleId": "submission-artifacts",
+      "state": "partial",
+      "claim": {
+        "items": [
+          "Verify legal eligibility and no conflicts; join on Devpost",
+          "Entrant creates original work from own ideas and creativity; document actual contributions, technical assistance, AI assistance and ownership.",
+          "Publish working agentic site; manifest + resolved network + runtime + interacting UI",
+          "Compare against submission-start MVP 0.2; verify public HTTPS and browser operation",
+          "Record under-two-minute browser demo, using real entrant explanation (not AI-generated), with permission for any third-party material; publicly share video on YouTube.",
+          "Provide project text and screenshots; review final rules before personally submitting"
+        ]
+      },
+      "paraphrase": "Official requirements and clearly labeled preparation tasks; specific submission fields and track obligations still require confirmation.",
+      "sourceUrl": "https://cognizant-agenticweb.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:40Z"
+    },
+    {
+      "eventId": "open-web",
+      "ruleId": "presentation",
+      "state": "verified",
+      "claim": {
+        "policy": "human_non_ai"
+      },
+      "paraphrase": "Entrant must personally explain browser demonstration; AI-generated explanation is not allowed.",
+      "sourceUrl": "https://cognizant-agenticweb.devpost.com/",
+      "checkedAt": "2026-12-24T01:10:40Z"
+    },
+    {
+      "eventId": "forge",
+      "ruleId": "registration-deadline",
+      "state": "unknown",
+      "claim": {
+        "utc": null,
+        "original": "No separate timestamp confirmed"
+      },
+      "paraphrase": "Registration: No separate timestamp confirmed. Exact UTC not confirmed.",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "forge",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2026-12-27T17:00:00Z",
+        "original": "Dec 27 2026, 12:00 EST"
+      },
+      "paraphrase": "Submission: Dec 27 2026, 12:00 EST. Exact UTC 2026-12-27T17:00:00Z.",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "forge",
+      "ruleId": "cash-prize",
+      "state": "partial",
+      "claim": {
+        "status": "unknown",
+        "amount": "Most rewards are credits/licenses; cash not verified"
+      },
+      "paraphrase": "Most rewards are credits/licenses; cash not verified",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "forge",
+      "ruleId": "ai-assistance",
+      "state": "verified",
+      "claim": {
+        "policy": "allowed"
+      },
+      "paraphrase": "AI coding assistants are explicitly permitted; event-period creation, originality, team attribution and public or organizer-accessible code required.",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "forge",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "required"
+      },
+      "paraphrase": "Current student status required.",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "forge",
+      "ruleId": "age-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "minimum13_guardian"
+      },
+      "paraphrase": "Minimum 13 or locally required consent age; minors under 18 require guardian permission.",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "forge",
+      "ruleId": "team-limit",
+      "state": "verified",
+      "claim": {
+        "max": 4
+      },
+      "paraphrase": "Maximum team size 4.",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "forge",
+      "ruleId": "entry-restrictions",
+      "state": "partial",
+      "claim": {
+        "note": "Current student worldwide where lawful; 13 or locally required consent age; under 18 requires guardian permission; exclusions for organizers, judges, mentors and immediate family."
+      },
+      "paraphrase": "Current student worldwide where lawful; 13 or locally required consent age; under 18 requires guardian permission; exclusions for organizers, judges, mentors and immediate family.",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "forge",
+      "ruleId": "submission-artifacts",
+      "state": "partial",
+      "claim": {
+        "items": [
+          "Verify student and consent/age eligibility, team size and exclusions",
+          "Choose track and build substantially during event, disclose any prior work",
+          "List all team members; one submission per team",
+          "Provide source for organizer review and project demo; re-read exact requirements",
+          "Review and submit personally"
+        ]
+      },
+      "paraphrase": "Official requirements and clearly labeled preparation tasks; specific submission fields and track obligations still require confirmation.",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "forge",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "A separate human presenter rule was not verified from this event rules page.",
+      "sourceUrl": "https://forgehacks-december-2026.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "future",
+      "ruleId": "registration-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2026-12-31T18:29:00Z",
+        "original": "Dec 31 2026, 23:59 IST"
+      },
+      "paraphrase": "Registration: Dec 31 2026, 23:59 IST. Exact UTC 2026-12-31T18:29:00Z.",
+      "sourceUrl": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "future",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-07T18:29:00Z",
+        "original": "Jan 7 2027, 23:59 IST"
+      },
+      "paraphrase": "Submission: Jan 7 2027, 23:59 IST. Exact UTC 2027-01-07T18:29:00Z.",
+      "sourceUrl": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "future",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 5,000 total cash pool"
+      },
+      "paraphrase": "USD 5,000 total cash pool",
+      "sourceUrl": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "future",
+      "ruleId": "ai-assistance",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "AI agent development is central; contestant use of AI coding assistance not explicitly addressed on the checked page.",
+      "sourceUrl": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "future",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "Students and other builders may participate.",
+      "sourceUrl": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "future",
+      "ruleId": "age-policy",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No separate age rule verified from the reviewed general page.",
+      "sourceUrl": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "future",
+      "ruleId": "team-limit",
+      "state": "verified",
+      "claim": {
+        "max": 4
+      },
+      "paraphrase": "Maximum team size 4.",
+      "sourceUrl": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "future",
+      "ruleId": "entry-restrictions",
+      "state": "partial",
+      "claim": {
+        "note": "Online and global; students, developers, professionals and founders. General page does not establish all legal and account requirements."
+      },
+      "paraphrase": "Online and global; students, developers, professionals and founders. General page does not establish all legal and account requirements.",
+      "sourceUrl": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "future",
+      "ruleId": "submission-artifacts",
+      "state": "partial",
+      "claim": {
+        "items": [
+          "Choose one of six problem statements; inspect the full participant guide",
+          "Register team of 1–4 before registration closes",
+          "Demonstrate actual use of Future AGI to evaluate, guard or observe the agent",
+          "Save reproducible evaluation evidence and prepare walkthrough for mentoring/finals",
+          "Review official dashboard submission fields; personally submit"
+        ]
+      },
+      "paraphrase": "Official requirements and clearly labeled preparation tasks; specific submission fields and track obligations still require confirmation.",
+      "sourceUrl": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "future",
+      "ruleId": "presentation",
+      "state": "verified",
+      "claim": {
+        "policy": "human_final"
+      },
+      "paraphrase": "Shortlisted teams personally present or defend their work; further format details remain to be checked.",
+      "sourceUrl": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "checkedAt": "2026-12-24T01:10:31Z"
+    },
+    {
+      "eventId": "modelscope",
+      "ruleId": "registration-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-10T10:00:00Z",
+        "original": "2027年1月10日 18:00 北京时间"
+      },
+      "paraphrase": "Registration: 2027年1月10日 18:00 北京时间. Exact UTC 2027-01-10T10:00:00Z.",
+      "sourceUrl": "https://yinchao-ms-aiht2027.ms.show/",
+      "checkedAt": "2026-12-24T00:48:00Z"
+    },
+    {
+      "eventId": "modelscope",
+      "ruleId": "submission-deadline",
+      "state": "unknown",
+      "claim": {
+        "utc": null,
+        "original": "2027年3月上旬（具体时刻待核实）"
+      },
+      "paraphrase": "Submission: 2027年3月上旬（具体时刻待核实）. Exact UTC not confirmed.",
+      "sourceUrl": "https://yinchao-ms-aiht2027.ms.show/",
+      "checkedAt": "2026-12-24T00:48:00Z"
+    },
+    {
+      "eventId": "modelscope",
+      "ruleId": "cash-prize",
+      "state": "partial",
+      "claim": {
+        "status": "announced",
+        "amount": "Cash pool announced; exact amount not confirmed"
+      },
+      "paraphrase": "Cash pool announced; exact amount not confirmed",
+      "sourceUrl": "https://yinchao-ms-aiht2027.ms.show/",
+      "checkedAt": "2026-12-24T00:48:00Z"
+    },
+    {
+      "eventId": "modelscope",
+      "ruleId": "ai-assistance",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "Track-level AI assistance and compute rules require review; team members are expected to contribute deeply.",
+      "sourceUrl": "https://yinchao-ms-aiht2027.ms.show/",
+      "checkedAt": "2026-12-24T00:48:00Z"
+    },
+    {
+      "eventId": "modelscope",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "General entrant eligibility does not restrict academic background; individual tracks can differ.",
+      "sourceUrl": "https://yinchao-ms-aiht2027.ms.show/",
+      "checkedAt": "2026-12-24T00:48:00Z"
+    },
+    {
+      "eventId": "modelscope",
+      "ruleId": "age-policy",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No separate age rule verified from the reviewed general page.",
+      "sourceUrl": "https://yinchao-ms-aiht2027.ms.show/",
+      "checkedAt": "2026-12-24T00:48:00Z"
+    },
+    {
+      "eventId": "modelscope",
+      "ruleId": "team-limit",
+      "state": "verified",
+      "claim": {
+        "max": 3
+      },
+      "paraphrase": "Maximum team size 3.",
+      "sourceUrl": "https://yinchao-ms-aiht2027.ms.show/",
+      "checkedAt": "2026-12-24T00:48:00Z"
+    },
+    {
+      "eventId": "modelscope",
+      "ruleId": "entry-restrictions",
+      "state": "partial",
+      "claim": {
+        "note": "Global open-source builders; no general education restriction. Certain school-specific portals and tracks impose extra requirements."
+      },
+      "paraphrase": "Global open-source builders; no general education restriction. Certain school-specific portals and tracks impose extra requirements.",
+      "sourceUrl": "https://yinchao-ms-aiht2027.ms.show/",
+      "checkedAt": "2026-12-24T00:48:00Z"
+    },
+    {
+      "eventId": "modelscope",
+      "ruleId": "submission-artifacts",
+      "state": "partial",
+      "claim": {
+        "items": [
+          "Select specific topic and inspect its restrictions, compute and test baseline",
+          "Team of 1–3; verify any school-specific or track-specific requirement",
+          "Prepare runnable open-source code, tests, reproducibility instructions and actual experiments",
+          "Publish to ModelScope and GitHub with cross-links, except specified upstream-fork rules",
+          "Review exact submission date/format and prepare personal final defense"
+        ]
+      },
+      "paraphrase": "Official requirements and clearly labeled preparation tasks; specific submission fields and track obligations still require confirmation.",
+      "sourceUrl": "https://yinchao-ms-aiht2027.ms.show/",
+      "checkedAt": "2026-12-24T00:48:00Z"
+    },
+    {
+      "eventId": "modelscope",
+      "ruleId": "presentation",
+      "state": "verified",
+      "claim": {
+        "policy": "human_final"
+      },
+      "paraphrase": "Shortlisted teams personally present or defend their work; further format details remain to be checked.",
+      "sourceUrl": "https://yinchao-ms-aiht2027.ms.show/",
+      "checkedAt": "2026-12-24T00:48:00Z"
+    },
+    {
+      "eventId": "twilio-voice-2027",
+      "ruleId": "registration-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-26T01:00:00Z",
+        "original": "Jan 25 2027, 17:00 PST"
+      },
+      "paraphrase": "Registration closes at the same time as submission.",
+      "sourceUrl": "https://twilio.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "twilio-voice-2027",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-26T01:00:00Z",
+        "original": "Jan 25 2027, 17:00 PST"
+      },
+      "paraphrase": "Close of submission window. Opened Dec 1 2026, 09:00 Pacific.",
+      "sourceUrl": "https://twilio.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "twilio-voice-2027",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 30,000 cash; two tracks each 7,500 / 3,000; six awards of 1,500"
+      },
+      "paraphrase": "Monetary awards; promotional platform credits have no cash value.",
+      "sourceUrl": "https://twilio.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "twilio-voice-2027",
+      "ruleId": "ai-assistance",
+      "state": "partial",
+      "claim": {
+        "policy": "conditional"
+      },
+      "paraphrase": "Rules permit outside technical assistance only with entrant-originated work and ideas and complete rights; AI coding permission not expressly settled.",
+      "sourceUrl": "https://twilio.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "twilio-voice-2027",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "Individuals, teams and organizations may enter; not student-only.",
+      "sourceUrl": "https://twilio.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "twilio-voice-2027",
+      "ruleId": "age-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "majority"
+      },
+      "paraphrase": "Entrants must meet local majority age.",
+      "sourceUrl": "https://twilio.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "twilio-voice-2027",
+      "ruleId": "team-limit",
+      "state": "unknown",
+      "claim": {
+        "max": null
+      },
+      "paraphrase": "No numeric team cap established from checked eligibility rules.",
+      "sourceUrl": "https://twilio.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "twilio-voice-2027",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "Legal residence and exclusions apply; Brazil, Quebec, Russia, Crimea, Cuba, Iran and North Korea expressly excluded; conflict rules. Twilio account must meet service conditions."
+      },
+      "paraphrase": "Check jurisdiction, conflicts and Twilio service eligibility separately; no individual eligibility assumed.",
+      "sourceUrl": "https://twilio.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "twilio-voice-2027",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Build working phone-based AI using eligible Twilio voice products",
+          "Public open-source repo; project description and live call demonstration",
+          "Provide judge access and testing call number or hosted trigger; English or translation"
+        ]
+      },
+      "paraphrase": "Live voice workflow and reproducible submission required.",
+      "sourceUrl": "https://twilio.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "twilio-voice-2027",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://twilio.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "pico-space-2027",
+      "ruleId": "registration-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-02-01T20:00:00Z",
+        "original": "Feb 1 2027, 12:00 PST"
+      },
+      "paraphrase": "One combined registration and submission window.",
+      "sourceUrl": "https://pico-space-program.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "pico-space-2027",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-02-01T20:00:00Z",
+        "original": "Feb 1 2027, 12:00 PST"
+      },
+      "paraphrase": "Submission closes at noon Pacific; opened Nov 18 2026.",
+      "sourceUrl": "https://pico-space-program.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "pico-space-2027",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 66,000 cash; largest Native Spatial SDK new-project prize USD 10,000"
+      },
+      "paraphrase": "Dec 22 revision gives $66,000 monetary total; individual award categories vary.",
+      "sourceUrl": "https://pico-space-program.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "pico-space-2027",
+      "ruleId": "ai-assistance",
+      "state": "verified",
+      "claim": {
+        "policy": "allowed"
+      },
+      "paraphrase": "AI coding explicitly encouraged, required for two agent/model award categories; entrant accountable, tools/models disclosed; automated bulk submissions forbidden.",
+      "sourceUrl": "https://pico-space-program.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "pico-space-2027",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "General categories are not student-only; University Cup is a separate category.",
+      "sourceUrl": "https://pico-space-program.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "pico-space-2027",
+      "ruleId": "age-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "majority"
+      },
+      "paraphrase": "Must be at least 18 and meet local age of majority.",
+      "sourceUrl": "https://pico-space-program.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "pico-space-2027",
+      "ruleId": "team-limit",
+      "state": "unknown",
+      "claim": {
+        "max": null
+      },
+      "paraphrase": "No numeric team cap established; representative/submission limits separate.",
+      "sourceUrl": "https://pico-space-program.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "pico-space-2027",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "Cash/solo/representative eligibility only legal residents US, Canada excluding Quebec, EU/EEA, UK, Switzerland, Türkiye and listed European states. Mainland China not included. Noneligible team members may contribute with eligible representative but cannot receive cash/travel."
+      },
+      "paraphrase": "Allowed contribution is not individual cash eligibility. Check precise legal-residence list in Section 3.",
+      "sourceUrl": "https://pico-space-program.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "pico-space-2027",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Run spatial project on PICO platform or emulator",
+          "Choose SDK or Unity/other allowed engine; disclose AI tools and relevant build evidence",
+          "For headset prizes supply deployed project and public GitHub repo; other awards have distinct requirements"
+        ]
+      },
+      "paraphrase": "Requirements vary by category; Dec22 removed general repo requirement.",
+      "sourceUrl": "https://pico-space-program.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "pico-space-2027",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://pico-space-program.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cloud9-jetbrains-2027",
+      "ruleId": "registration-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-12T19:00:00Z",
+        "original": "Jan 12 2027, 11:00 PST"
+      },
+      "paraphrase": "Registration and submission close together.",
+      "sourceUrl": "https://cloud9.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cloud9-jetbrains-2027",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-12T19:00:00Z",
+        "original": "Jan 12 2027, 11:00 PST"
+      },
+      "paraphrase": "Final deadline; opened Nov 17 2026, 11:00 Pacific.",
+      "sourceUrl": "https://cloud9.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cloud9-jetbrains-2027",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 25,000 cash across categories and bonus; travel benefits separate"
+      },
+      "paraphrase": "Cash subtotal is $24k categories plus $1k workflow bonus; GDC/travel noncash.",
+      "sourceUrl": "https://cloud9.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cloud9-jetbrains-2027",
+      "ruleId": "ai-assistance",
+      "state": "verified",
+      "claim": {
+        "policy": "allowed"
+      },
+      "paraphrase": "JetBrains AI coding tools explicitly feature in accepted workflows and bonus. Entrant originality, rights, tool licences and technical-assistance limits apply.",
+      "sourceUrl": "https://cloud9.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cloud9-jetbrains-2027",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "Individuals, teams and organizations can enter; general prizes not student-only.",
+      "sourceUrl": "https://cloud9.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cloud9-jetbrains-2027",
+      "ruleId": "age-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "majority"
+      },
+      "paraphrase": "Local legal majority required.",
+      "sourceUrl": "https://cloud9.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cloud9-jetbrains-2027",
+      "ruleId": "team-limit",
+      "state": "unknown",
+      "claim": {
+        "max": null
+      },
+      "paraphrase": "No numeric team maximum established in checked eligibility rules.",
+      "sourceUrl": "https://cloud9.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cloud9-jetbrains-2027",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "Legal residence and conflicts apply; usual excluded countries/territories listed. Use at least one qualifying JetBrains tool; student IDE licence cannot activate provided AI Ultimate offer."
+      },
+      "paraphrase": "Licence-offer limitation is not a ban on student entrants.",
+      "sourceUrl": "https://cloud9.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cloud9-jetbrains-2027",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Create/update qualifying esports-related project using JetBrains tool",
+          "Public open-source repository and text describing actual required technology use",
+          "Show functional demo and meet category-specific rules"
+        ]
+      },
+      "paraphrase": "Project and source must establish genuine tool use.",
+      "sourceUrl": "https://cloud9.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cloud9-jetbrains-2027",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://cloud9.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cosmo-2027",
+      "ruleId": "registration-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-18T22:00:00Z",
+        "original": "Jan 18 2027, 16:00 CST (UTC-6)"
+      },
+      "paraphrase": "Registration remains available until project cutoff.",
+      "sourceUrl": "https://cosmohacks.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cosmo-2027",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-18T22:00:00Z",
+        "original": "Jan 18 2027, 16:00 CST (UTC-6)"
+      },
+      "paraphrase": "Build period ends at same time; started Dec 19 2026, 10:00 CST.",
+      "sourceUrl": "https://cosmohacks.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cosmo-2027",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 1,700 cash: 1,400 division awards + 300 GradBuddy; sponsor benefits separate"
+      },
+      "paraphrase": "Do not count advertised potential sponsor benefits as cash.",
+      "sourceUrl": "https://cosmohacks.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cosmo-2027",
+      "ruleId": "ai-assistance",
+      "state": "verified",
+      "claim": {
+        "policy": "allowed"
+      },
+      "paraphrase": "AI development tools allowed; students must understand and explain their use and disclose it.",
+      "sourceUrl": "https://cosmohacks.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cosmo-2027",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "required"
+      },
+      "paraphrase": "Current students only, including university master's and PhD; college+ division separate.",
+      "sourceUrl": "https://cosmohacks.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cosmo-2027",
+      "ruleId": "age-policy",
+      "state": "partial",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "Minimum age 13 explicitly stated; guardian and other local age rules not established.",
+      "sourceUrl": "https://cosmohacks.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cosmo-2027",
+      "ruleId": "team-limit",
+      "state": "verified",
+      "claim": {
+        "max": 4
+      },
+      "paraphrase": "Solo to four students in the same division; one team/project per person.",
+      "sourceUrl": "https://cosmohacks.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cosmo-2027",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "Only students in matching divisions; theme student/community life, original event-period work; update division/country and join event Discord to establish prize eligibility."
+      },
+      "paraphrase": "Check actual student status, lawful residence and division before entry.",
+      "sourceUrl": "https://cosmohacks.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cosmo-2027",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Build during event window and credit external components",
+          "Public GitHub repository",
+          "2–3 minute project demonstration video; disclose AI use and accurately explain the work"
+        ]
+      },
+      "paraphrase": "Remote event with original project, source and demo.",
+      "sourceUrl": "https://cosmohacks.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "cosmo-2027",
+      "ruleId": "presentation",
+      "state": "partial",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "A short demo explaining how team built and used AI is required; AI-generated narration itself not settled.",
+      "sourceUrl": "https://cosmohacks.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "machine-age-2027",
+      "ruleId": "registration-deadline",
+      "state": "unknown",
+      "claim": {
+        "utc": null,
+        "original": "No distinct registration cutoff stated"
+      },
+      "paraphrase": "No distinct registration cutoff stated. Recheck before entry.",
+      "sourceUrl": "https://machineage.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "machine-age-2027",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-03-31T21:00:00Z",
+        "original": "Mar 31 2027, 17:00 EDT"
+      },
+      "paraphrase": "Devpost schedule establishes submission close; opens Jan 1 00:00 EST.",
+      "sourceUrl": "https://machineage.devpost.com/details/dates",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "machine-age-2027",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 10,000 cash: 5,000 / 3,000 / 2,000; potential extras unconfirmed"
+      },
+      "paraphrase": "Three announced cash awards; other rewards may be added.",
+      "sourceUrl": "https://machineage.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "machine-age-2027",
+      "ruleId": "ai-assistance",
+      "state": "verified",
+      "claim": {
+        "policy": "allowed"
+      },
+      "paraphrase": "Rules allow AI models and development tools; original contributions, event-period meaningful development, licensing and rights still required.",
+      "sourceUrl": "https://machineage.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "machine-age-2027",
+      "ruleId": "student-policy",
+      "state": "partial",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "Overview participation badge says students only, while body and rules allow participants worldwide including professionals. Treat student restriction as unresolved.",
+      "sourceUrl": "https://machineage.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "machine-age-2027",
+      "ruleId": "age-policy",
+      "state": "partial",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "Rules say 18+ or lawful guardian consent; overview says local majority. Do not assume minor eligibility.",
+      "sourceUrl": "https://machineage.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "machine-age-2027",
+      "ruleId": "team-limit",
+      "state": "verified",
+      "claim": {
+        "max": 5
+      },
+      "paraphrase": "Solo or team up to five; one competing team per participant.",
+      "sourceUrl": "https://machineage.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "machine-age-2027",
+      "ruleId": "entry-restrictions",
+      "state": "partial",
+      "claim": {
+        "note": "Worldwide advertised, but badge excludes professional organizations and says students only while detailed body says everyone. Clarify category and local age before entry. Substantial new work in competition period required."
+      },
+      "paraphrase": "Eligibility conflict remains unresolved; not a recommendation for nonstudents.",
+      "sourceUrl": "https://machineage.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "machine-age-2027",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Build original functional AI project during 90-day window",
+          "Working link and 2–5 minute demonstration",
+          "Source repository, technical documentation and truthful team roles"
+        ]
+      },
+      "paraphrase": "Existing foundation allowed only with substantial new work.",
+      "sourceUrl": "https://machineage.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "machine-age-2027",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://machineage.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "developerweek-2027",
+      "ruleId": "registration-deadline",
+      "state": "partial",
+      "claim": {
+        "utc": null,
+        "original": "Before Jan 25 2027 kickoff; exact registration cutoff not published"
+      },
+      "paraphrase": "Pre-registration on Devpost and Eventbrite required; do not infer exact last available time.",
+      "sourceUrl": "https://developerweek-2027-hackathon.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "developerweek-2027",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-02-11T18:00:00Z",
+        "original": "Feb 11 2027, 10:00 PST"
+      },
+      "paraphrase": "Final projects due at 10:00 Pacific; organizer instructions confirm no late entries.",
+      "sourceUrl": "https://docs.google.com/document/d/e/2PACX-1vTczA7eXTZP2fhHCfBAoOO-YGiq5zDNg9XO7OtEp-zm29tjG4beMWKoE9MBq6MkmJkydl3vSehtwofL/pub",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "developerweek-2027",
+      "ruleId": "cash-prize",
+      "state": "partial",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 13,000 cash advertised in Devpost sponsor slots; main grand prize noncash; details pending"
+      },
+      "paraphrase": "Sponsor prizes show cash amounts, but exact challenges remain January placeholders; overall award includes goods/passes.",
+      "sourceUrl": "https://developerweek-2027-hackathon.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "developerweek-2027",
+      "ruleId": "ai-assistance",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No general AI development permission established from organizer rules/instructions; individual sponsor rules may differ.",
+      "sourceUrl": "https://docs.google.com/document/d/e/2PACX-1vTczA7eXTZP2fhHCfBAoOO-YGiq5zDNg9XO7OtEp-zm29tjG4beMWKoE9MBq6MkmJkydl3vSehtwofL/pub",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "developerweek-2027",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "Event not restricted to students; any country's participants allowed subject to applicable exclusions.",
+      "sourceUrl": "https://developerweek-2027-hackathon.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "developerweek-2027",
+      "ruleId": "age-policy",
+      "state": "partial",
+      "claim": {
+        "policy": "majority"
+      },
+      "paraphrase": "Rules specify 18+; overview additionally states local majority; use both checks.",
+      "sourceUrl": "https://developerweek-2027-hackathon.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "developerweek-2027",
+      "ruleId": "team-limit",
+      "state": "verified",
+      "claim": {
+        "max": 5
+      },
+      "paraphrase": "Team size one to five; larger teams excluded from prizes.",
+      "sourceUrl": "https://docs.google.com/document/d/e/2PACX-1vTczA7eXTZP2fhHCfBAoOO-YGiq5zDNg9XO7OtEp-zm29tjG4beMWKoE9MBq6MkmJkydl3vSehtwofL/pub",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "developerweek-2027",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "International remote and in-person event; dual pre-registration. Build from scratch. Sponsor-specific conditions not all released; finalist presentations may involve onsite or video arrangements."
+      },
+      "paraphrase": "Organizer instructions require new project and each team member's registration.",
+      "sourceUrl": "https://docs.google.com/document/d/e/2PACX-1vTczA7eXTZP2fhHCfBAoOO-YGiq5zDNg9XO7OtEp-zm29tjG4beMWKoE9MBq6MkmJkydl3vSehtwofL/pub",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "developerweek-2027",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Register all actual team members",
+          "Submit newly built app with project story, video and participant roles",
+          "Select sponsor challenge(s); each may add conditions; finalise through Devpost by cutoff"
+        ]
+      },
+      "paraphrase": "Overall judging uses progress, concept and feasibility.",
+      "sourceUrl": "https://docs.google.com/document/d/e/2PACX-1vTczA7eXTZP2fhHCfBAoOO-YGiq5zDNg9XO7OtEp-zm29tjG4beMWKoE9MBq6MkmJkydl3vSehtwofL/pub",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "developerweek-2027",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://docs.google.com/document/d/e/2PACX-1vTczA7eXTZP2fhHCfBAoOO-YGiq5zDNg9XO7OtEp-zm29tjG4beMWKoE9MBq6MkmJkydl3vSehtwofL/pub",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "united-hacks-v8",
+      "ruleId": "registration-deadline",
+      "state": "unknown",
+      "claim": {
+        "utc": null,
+        "original": "No distinct registration cutoff stated"
+      },
+      "paraphrase": "No distinct registration cutoff stated. Recheck before entry.",
+      "sourceUrl": "https://unitedhacksv8.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "united-hacks-v8",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-10T17:00:00Z",
+        "original": "Jan 10 2027, 12:00 EST"
+      },
+      "paraphrase": "Submission window starts after Jan 8 opening at 19:00 EST.",
+      "sourceUrl": "https://unitedhacksv8.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "united-hacks-v8",
+      "ruleId": "cash-prize",
+      "state": "partial",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 5,700 listed category + sponsor cash; USD 18,700 badge overstates actual cash"
+      },
+      "paraphrase": "Four General/Theme awards total $700 plus Decree $5,000; participant $13 is explicitly noncash. Cash terms of sponsor track incomplete.",
+      "sourceUrl": "https://unitedhacksv8.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "united-hacks-v8",
+      "ruleId": "ai-assistance",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No AI coding policy established. Code from before event not permitted; all work must be original.",
+      "sourceUrl": "https://unitedhacksv8.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "united-hacks-v8",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "required"
+      },
+      "paraphrase": "Students required; platform overview confirms student-only.",
+      "sourceUrl": "https://unitedhacksv8.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "united-hacks-v8",
+      "ruleId": "age-policy",
+      "state": "partial",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "Rules say over 13; overview badge says 13+. Exact threshold and guardian requirements unresolved.",
+      "sourceUrl": "https://unitedhacksv8.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "united-hacks-v8",
+      "ruleId": "team-limit",
+      "state": "verified",
+      "claim": {
+        "max": 4
+      },
+      "paraphrase": "One to four; one team/project per entrant; members on Devpost.",
+      "sourceUrl": "https://unitedhacksv8.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "united-hacks-v8",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "Student-only international online event; original new event-period code, no reuse of other contest entries, English submission, Discord and MLH conduct requirements."
+      },
+      "paraphrase": "AI permission is unresolved; avoid reusing any prior competition project.",
+      "sourceUrl": "https://unitedhacksv8.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "united-hacks-v8",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Build original new project after opening",
+          "Public code repository, 2–5 minute demo, English written explanation",
+          "Record real members; optional live demo; no prior contest reuse"
+        ]
+      },
+      "paraphrase": "Track theme disclosed at opening.",
+      "sourceUrl": "https://unitedhacksv8.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "united-hacks-v8",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://unitedhacksv8.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "hackrise-2027",
+      "ruleId": "registration-deadline",
+      "state": "unknown",
+      "claim": {
+        "utc": null,
+        "original": "No distinct registration cutoff stated"
+      },
+      "paraphrase": "No distinct registration cutoff stated. Recheck before entry.",
+      "sourceUrl": "https://hackrise-26.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "hackrise-2027",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-31T11:30:00Z",
+        "original": "Jan 31 2027, 17:00 IST"
+      },
+      "paraphrase": "Final listed cutoff at 17:00 India time.",
+      "sourceUrl": "https://hackrise-26.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "hackrise-2027",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "INR 1,000 cash, one award; certificate separate"
+      },
+      "paraphrase": "One monetary award plus certificate.",
+      "sourceUrl": "https://hackrise-26.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "hackrise-2027",
+      "ruleId": "ai-assistance",
+      "state": "verified",
+      "claim": {
+        "policy": "allowed"
+      },
+      "paraphrase": "AI tools permitted if participant understands and explains implementation; originality remains required.",
+      "sourceUrl": "https://hackrise-26.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "hackrise-2027",
+      "ruleId": "student-policy",
+      "state": "partial",
+      "claim": {
+        "policy": "required"
+      },
+      "paraphrase": "Overview badge specifies college students only; rules do not restate student restriction.",
+      "sourceUrl": "https://hackrise-26.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "hackrise-2027",
+      "ruleId": "age-policy",
+      "state": "partial",
+      "claim": {
+        "policy": "majority"
+      },
+      "paraphrase": "Overview specifies local legal majority; no further age rule in body.",
+      "sourceUrl": "https://hackrise-26.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "hackrise-2027",
+      "ruleId": "team-limit",
+      "state": "partial",
+      "claim": {
+        "max": null
+      },
+      "paraphrase": "Overview requires 2–3 people; rules permit solo or 2–4. Numeric team cap is conflicting, not verified.",
+      "sourceUrl": "https://hackrise-26.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "hackrise-2027",
+      "ruleId": "entry-restrictions",
+      "state": "partial",
+      "claim": {
+        "note": "College student badge and team-size contradiction. Rules require original event-period major development and theme alignment; country exclusions in header."
+      },
+      "paraphrase": "Do not assume solo registration works; organizer must resolve team-size discrepancy.",
+      "sourceUrl": "https://hackrise-26.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "hackrise-2027",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Provide original prototype, source link and team details",
+          "Explain problem and project, technology/AI used, slide deck and demo video",
+          "Understand implementation and submit within cutoff"
+        ]
+      },
+      "paraphrase": "Functional demonstration required.",
+      "sourceUrl": "https://hackrise-26.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "hackrise-2027",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://hackrise-26.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "mozilla-speaking-2027",
+      "ruleId": "registration-deadline",
+      "state": "partial",
+      "claim": {
+        "utc": null,
+        "original": "Register during competition period; exact separate cutoff not stated"
+      },
+      "paraphrase": "Individual registration must precede team participation and data access; no distinct cutoff found.",
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "mozilla-speaking-2027",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-01-19T23:59:00Z",
+        "original": "Jan 19 2027, 23:59 UTC"
+      },
+      "paraphrase": "Select final entry before competition end.",
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "mozilla-speaking-2027",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 10,000 cash: 5,000 / 3,000 / 2,000"
+      },
+      "paraphrase": "Three monetary awards; payout subject to eligibility.",
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "mozilla-speaking-2027",
+      "ruleId": "ai-assistance",
+      "state": "partial",
+      "claim": {
+        "policy": "conditional"
+      },
+      "paraphrase": "Public licensed model weights allowed only with local execution; do not send competition data to hosted model APIs. Unqualified AI coding permission not established.",
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "mozilla-speaking-2027",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "Natural persons meeting age and legal residence conditions; no student-only condition.",
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "mozilla-speaking-2027",
+      "ruleId": "age-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "majority"
+      },
+      "paraphrase": "18+ and local age of majority.",
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "mozilla-speaking-2027",
+      "ruleId": "team-limit",
+      "state": "unknown",
+      "claim": {
+        "max": null
+      },
+      "paraphrase": "Team collaboration allowed; no numeric maximum found.",
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "mozilla-speaking-2027",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "One account/person, one team; sanctions/residence rules and conflict exclusions. Russian Federation participants not eligible for prize. External training data needs redistribution rights and publication on MDC."
+      },
+      "paraphrase": "Cash eligibility distinct from ability to run models; no proprietary hosted data inference.",
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "mozilla-speaking-2027",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Build local system and package processed test data per official format",
+          "Select one final submission",
+          "Finalists provide reproducible code, weights, configurations and dependencies; MPL winner licence; publish external training data on MDC"
+        ]
+      },
+      "paraphrase": "Technical output and verifiable licensing are required.",
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "mozilla-speaking-2027",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://competitions.mozilladatacollective.com/competitions/6/speaking-fast-and-slow/page/17/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "nasa-data-discovery-2027",
+      "ruleId": "registration-deadline",
+      "state": "partial",
+      "claim": {
+        "utc": null,
+        "original": "Register within competition period; no separate cutoff stated"
+      },
+      "paraphrase": "Registration required; distinct last registration time unconfirmed.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "nasa-data-discovery-2027",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2027-02-23T23:59:00Z",
+        "original": "Feb 23 2027, 23:59 UTC (Phase 1)"
+      },
+      "paraphrase": "Phase 1 proposal deadline; January midpoint is optional. Later phases only for selected teams.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "nasa-data-discovery-2027",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 380,000 across all phases; Phase 1 150,000, up to ten winners; subsequent participation required"
+      },
+      "paraphrase": "Prize delivery is conditional; Phase1 winners must continue to Phase2A.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "nasa-data-discovery-2027",
+      "ruleId": "ai-assistance",
+      "state": "partial",
+      "claim": {
+        "policy": "conditional"
+      },
+      "paraphrase": "External models require publicly available licensed weights and local execution; competition data must not go to third-party hosted model/services unless expressly authorized. AI writing policy not settled.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "nasa-data-discovery-2027",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "Researchers at any career stage and independent participants; not a student-only event.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "nasa-data-discovery-2027",
+      "ruleId": "age-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "majority"
+      },
+      "paraphrase": "At least 18 and local majority; monetary awards have additional citizenship requirements.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "nasa-data-discovery-2027",
+      "ruleId": "team-limit",
+      "state": "unknown",
+      "claim": {
+        "max": null
+      },
+      "paraphrase": "Teams allowed; no numeric team maximum confirmed.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "nasa-data-discovery-2027",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "Individual cash requires US citizen/permanent resident aged 18+, teams US citizen/permanent resident lead; qualifying FAR foreign team members under specific US-affiliation conditions cannot receive sponsor cash. Federal entities/employees excluded from cash; sanctions and conflicts apply."
+      },
+      "paraphrase": "Foreign solo recognition is not cash eligibility; refer to complete eligibility terms.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "nasa-data-discovery-2027",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Submit original proposal via chosen official track; optional midpoint review",
+          "If selected, carry out research phases and supply reproducible analysis/code/data/manuscript",
+          "Follow data licensing/rights and documentation requirements"
+        ]
+      },
+      "paraphrase": "Stage-specific entry and prize conditions apply.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "nasa-data-discovery-2027",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://www.drivendata.org/competitions/314/data-to-discovery-propose/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "social-science-predictions-2027",
+      "ruleId": "registration-deadline",
+      "state": "partial",
+      "claim": {
+        "utc": null,
+        "original": "Registration available; initial forecasts lock Mar 1; later-round entry possible"
+      },
+      "paraphrase": "Registration is open; submission opening scheduled late January, and later entry can qualify for round prizes only.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "social-science-predictions-2027",
+      "ruleId": "submission-deadline",
+      "state": "partial",
+      "claim": {
+        "utc": null,
+        "original": "First lock Mar 1 2027 23:59:59 UTC; ultimate cutoff not yet established"
+      },
+      "paraphrase": "Mar 1 is required for overall awards, not a universal final deadline. Use separate milestone; do not mark later-round eligibility closed.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "social-science-predictions-2027",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 500,000 total; round and overall cash, recognition-only awards separate"
+      },
+      "paraphrase": "Monetary prizes span two divisions; winning scores must exceed benchmark.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "social-science-predictions-2027",
+      "ruleId": "ai-assistance",
+      "state": "verified",
+      "claim": {
+        "policy": "allowed"
+      },
+      "paraphrase": "Open division allows hosted models/data subject to service/privacy rules. Reproducible division offline inference; AI coding/debugging permitted but not hosted processing of data; no result leakage.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "social-science-predictions-2027",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "Natural persons meeting eligibility; student recognition separate, noncash.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "social-science-predictions-2027",
+      "ruleId": "age-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "majority"
+      },
+      "paraphrase": "At least 18 and majority in residence jurisdiction.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "social-science-predictions-2027",
+      "ruleId": "team-limit",
+      "state": "unknown",
+      "claim": {
+        "max": null
+      },
+      "paraphrase": "Team allowed; one participant/team; no numeric team cap verified.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "social-science-predictions-2027",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "No authors of prediction-set trials; organizer/staff conflicts, lawful residency and sanctions; one account/team. Do not seek unreleased RCT results, including automated search; hosted-data use rules differ by division."
+      },
+      "paraphrase": "Forecast using permitted methods without contacting trial authors or retrieving outcomes before closure.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "social-science-predictions-2027",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Register and choose Open or Reproducible division",
+          "Submit full initial forecasts at first lock to qualify for overall prizes",
+          "Open winners provide methods summary; reproducible finalists provide rerunnable container/data/models and MIT/Apache-licensed own work"
+        ]
+      },
+      "paraphrase": "Future submission details and additional lock dates need refresh.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "social-science-predictions-2027",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "qnx-global-2026",
+      "ruleId": "registration-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2026-12-15T19:00:00Z",
+        "original": "Dec 15 2026, 14:00 EST"
+      },
+      "paraphrase": "Registration ended before this review.",
+      "sourceUrl": "https://qnx.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "qnx-global-2026",
+      "ruleId": "submission-deadline",
+      "state": "verified",
+      "claim": {
+        "utc": "2026-12-15T19:00:00Z",
+        "original": "Dec 15 2026, 14:00 EST"
+      },
+      "paraphrase": "Submission ended; Jan 15–29 shown on overview is voting/judging, not new entry.",
+      "sourceUrl": "https://qnx.devpost.com/details/dates",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "qnx-global-2026",
+      "ruleId": "cash-prize",
+      "state": "verified",
+      "claim": {
+        "status": "announced",
+        "amount": "USD 50,000 cash; event closed to new submissions"
+      },
+      "paraphrase": "Announced monetary prize pool does not imply new entry.",
+      "sourceUrl": "https://qnx.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "qnx-global-2026",
+      "ruleId": "ai-assistance",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "Specific AI development policy not established in this closed-event screening.",
+      "sourceUrl": "https://qnx.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "qnx-global-2026",
+      "ruleId": "student-policy",
+      "state": "verified",
+      "claim": {
+        "policy": "open"
+      },
+      "paraphrase": "Individuals, teams, organizations; not student-only.",
+      "sourceUrl": "https://qnx.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "qnx-global-2026",
+      "ruleId": "age-policy",
+      "state": "partial",
+      "claim": {
+        "policy": "majority"
+      },
+      "paraphrase": "Rules specify 18+, overview legal majority; apply both where relevant.",
+      "sourceUrl": "https://qnx.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "qnx-global-2026",
+      "ruleId": "team-limit",
+      "state": "unknown",
+      "claim": {
+        "max": null
+      },
+      "paraphrase": "No numeric maximum established from checked rules.",
+      "sourceUrl": "https://qnx.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "qnx-global-2026",
+      "ruleId": "entry-restrictions",
+      "state": "verified",
+      "claim": {
+        "note": "Entry period ended; age/residence/conflict exclusions. Underlying project must target QNX 8.0. January 15–29 is judging/public voting."
+      },
+      "paraphrase": "Closed negative-control event, not a current opportunity.",
+      "sourceUrl": "https://qnx.devpost.com/details/dates",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "qnx-global-2026",
+      "ruleId": "submission-artifacts",
+      "state": "verified",
+      "claim": {
+        "items": [
+          "Historical requirement: QNX-targeted project or host tool",
+          "Historic submission now closed; do not attempt registration or submission"
+        ]
+      },
+      "paraphrase": "Retained only to demonstrate closed-date discrimination.",
+      "sourceUrl": "https://qnx.devpost.com/",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    },
+    {
+      "eventId": "qnx-global-2026",
+      "ruleId": "presentation",
+      "state": "unknown",
+      "claim": {
+        "policy": "unknown"
+      },
+      "paraphrase": "No specific AI-presenter rule established. Entrant must not misrepresent contribution.",
+      "sourceUrl": "https://qnx.devpost.com/rules",
+      "checkedAt": "2026-12-24T01:33:27Z"
+    }
+  ]
+}
