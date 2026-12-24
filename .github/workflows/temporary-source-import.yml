@@ -1,0 +1,229 @@
+# Temporary one-time source bootstrap. Install in the specified public repository
+# as .github/workflows/temporary-source-import.yml; remove manually after success.
+name: Temporary exact Contest Compass source import
+"on":
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: contest-compass-one-time-source-import
+  cancel-in-progress: false
+jobs:
+  import-reviewed-source:
+    if: ${{ github.repository == 'qq274268-dot/Contest-Compass' && github.ref == 'refs/heads/main' && github.event.repository.private == false }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Validate exact archive, stage only reviewed source, make local commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'qq274268-dot/Contest-Compass'
+          test "$GITHUB_REF" = 'refs/heads/main'
+          repo='https://github.com/qq274268-dot/Contest-Compass.git'
+          temp="$(mktemp -d "$RUNNER_TEMP/contest-compass-import.XXXXXX")"
+          chmod 700 "$temp"
+          mkdir -m 700 "$temp/home"
+          # Read only a fixed public repository. No token in this validation step.
+          env -i "PATH=$PATH" "HOME=$temp/home" LANG=C.UTF-8 GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null GIT_TERMINAL_PROMPT=0             timeout 45s git -c credential.helper= clone -q --depth 1 --single-branch --branch main "$repo" "$temp/repo"
+          dir="$temp/repo"
+          test "$(git -C "$dir" branch --show-current)" = main
+          base="$(git -C "$dir" rev-parse HEAD)"
+          python3 - "$dir" <<'PY_IMPORT'
+          """One-time exact source importer. No network, token, or push in this module."""
+          import hashlib,json,pathlib,re,stat,subprocess,sys,zipfile
+          from pathlib import Path,PurePosixPath
+
+          ZIP_NAME="Contest-Compass-v07-public-source-candidate.zip"
+          ZIP_SHA="d316697c2fafaca39442c20acb28fede10c55436efbf0b519b0dbcbb73e7f48e"
+          ZIP_SIZE=1161895
+          MANIFEST_NAME="FILE-MANIFEST.json"
+          MANIFEST_SHA="d0750d9965409828da4d23dc1df96d4ca8db07eecc44658c403841aa49dbbad7"
+          OFFICIAL=".github/workflows/official-scripted-conformance.yml"
+          OFFICIAL_SHA="e517447b6c25c2feff1673ff877d60295bcdd0aaf885c28b1cbefc793a5b7c7b"
+          BOOTSTRAP=".github/workflows/temporary-source-import.yml"
+          REPO="https://github.com/qq274268-dot/Contest-Compass.git"
+          INIT={"README.md",ZIP_NAME,OFFICIAL,BOOTSTRAP}
+          ROOT_NAMES={"README.md","SOURCES.md","LICENSE","THIRD_PARTY_NOTICES.md",".gitignore","licenses/JSON-Patch-upstream-MIT.txt","licenses/js-sha256-v0.11.1-MIT.txt",OFFICIAL,MANIFEST_NAME}
+          MAX_TOTAL=4489058
+          MAX_ENTRY=2_500_000
+
+          def fail(message):
+              raise SystemExit("Import refused: "+message)
+
+          def require(condition,message):
+              if not condition: fail(message)
+
+          def sha(data):
+              return hashlib.sha256(data).hexdigest()
+
+          def git(root,*args):
+              # Disable hooks and ignore optional global credential helpers. Only local git
+              # operations are used here; the future workflow has a separate push step.
+              return subprocess.check_output(["git","-c","core.hooksPath=/dev/null","-C",str(root),*args],stderr=subprocess.PIPE)
+
+          def strict_name(name):
+              if not isinstance(name,str) or not name or name.startswith("/") or "\\" in name or ":" in name or any(ord(c)<32 or ord(c)==127 for c in name):
+                  return False
+              parts=name.split("/")
+              if any(p in ("",".","..") or p.casefold()==".git" for p in parts):
+                  return False
+              if str(PurePosixPath(name))!=name:
+                  return False
+              return name in ROOT_NAMES or name.startswith("deploy/caller/") or name.startswith("deploy/peer/")
+
+          def exact_regular(root,name):
+              target=root.joinpath(*PurePosixPath(name).parts)
+              require(target.resolve(strict=False).is_relative_to(root),"path escapes worktree")
+              parent=target.parent
+              while parent!=root:
+                  require(not parent.is_symlink(),"symlink parent")
+                  if parent.exists():require(parent.is_dir(),"non-directory parent")
+                  parent=parent.parent
+              require(not target.is_symlink(),"symlink target")
+              if target.exists():require(target.is_file(),"non-regular target")
+              return target
+
+          def initial_repo(root):
+              require(git(root,"rev-parse","--show-toplevel").decode().strip()==str(root),"wrong Git worktree")
+              require(git(root,"branch","--show-current").decode().strip()=="main","branch not main")
+              require(git(root,"remote","get-url","origin").decode().strip()==REPO,"repository origin mismatch")
+              require(not git(root,"status","--porcelain=v1","--untracked-files=all"),"worktree not clean")
+              tracked={}
+              for row in git(root,"ls-files","--stage","-z").split(b"\0"):
+                  if not row:continue
+                  meta,name=row.decode("utf-8","strict").split("\t",1)
+                  mode,object_id,stage=meta.split(" ")
+                  require(mode in ("100644","100755") and stage=="0","non-regular tracked input")
+                  tracked[name]=mode
+              require(set(tracked)==INIT,"unexpected initial tracked paths; do not overwrite existing project files")
+              for name in INIT:require(exact_regular(root,name).is_file(),"initial path missing")
+              require(sha((root/OFFICIAL).read_bytes())==OFFICIAL_SHA,"preexisting official workflow bytes differ")
+              return git(root,"rev-parse","HEAD").decode().strip()
+
+          def archive_input(root):
+              archive=exact_regular(root,ZIP_NAME)
+              require(archive.stat().st_size==ZIP_SIZE,"ZIP size differs")
+              require(sha(archive.read_bytes())==ZIP_SHA,"ZIP SHA-256 mismatch")
+              data={}
+              with zipfile.ZipFile(archive,"r") as z:
+                  infos=z.infolist()
+                  require(len(infos)==127,"ZIP count differs")
+                  names=set(); casenames=set(); total=0
+                  for info in infos:
+                      name=info.filename
+                      require(strict_name(name),"path outside approved allowlist")
+                      require(name not in names and name.casefold() not in casenames,"duplicate or case-colliding names")
+                      require(not info.is_dir() and info.create_system==3 and stat.S_ISREG(info.external_attr>>16),"non-regular ZIP member")
+                      require(info.file_size>=0 and info.file_size<=MAX_ENTRY and not (info.flag_bits&1),"entry too large or encrypted")
+                      total+=info.file_size
+                      require(total<=MAX_TOTAL,"uncompressed total too large")
+                      names.add(name);casenames.add(name.casefold())
+                  require(total==MAX_TOTAL,"ZIP expanded size differs")
+                  require(ROOT_NAMES<=names,"root manifest/docs/official workflow missing")
+                  require(sum(x.startswith("deploy/caller/") for x in names)==50 and sum(x.startswith("deploy/peer/") for x in names)==68,"caller or peer file count differs")
+                  raw_manifest=z.read(MANIFEST_NAME)
+                  require(sha(raw_manifest)==MANIFEST_SHA,"manifest exact bytes mismatch")
+                  try:
+                      manifest=json.loads(raw_manifest.decode("utf-8"))
+                  except (UnicodeError,ValueError):fail("manifest not UTF-8 JSON")
+                  require(isinstance(manifest,dict) and manifest.get("schemaVersion")==1 and manifest.get("implementationVersion")=="V0.7","manifest identity mismatch")
+                  entries=manifest.get("files")
+                  require(isinstance(entries,dict) and len(entries)==126 and set(entries)==names-{MANIFEST_NAME},"manifest membership mismatch")
+                  for name,row in entries.items():
+                      require(isinstance(row,dict) and set(row)=={"bytes","sha256"} and type(row["bytes"]) is int and 0<=row["bytes"]<=MAX_ENTRY and isinstance(row["sha256"],str) and re.fullmatch("[a-f0-9]{64}",row["sha256"]) is not None,"manifest row invalid")
+                      b=z.read(name)
+                      require(len(b)==row["bytes"] and sha(b)==row["sha256"],"manifest member size/digest mismatch")
+                      data[name]=b
+                  data[MANIFEST_NAME]=raw_manifest
+              require(sha(data[OFFICIAL])==OFFICIAL_SHA and data[OFFICIAL]==(root/OFFICIAL).read_bytes(),"official workflow not exact")
+              return data
+
+          def stage_import(root):
+              root=root.resolve(strict=True)
+              start=initial_repo(root)
+              data=archive_input(root)
+              writes={p:b for p,b in data.items() if p!=OFFICIAL}
+              require(len(writes)==126 and all(not n.startswith(".github/") for n in writes),"workflow/import scope mismatch")
+              # Check every path before making any change. Only initial README may exist.
+              targets={}
+              for name in writes:
+                  target=exact_regular(root,name)
+                  require(not target.exists() or name=="README.md","target already exists")
+                  targets[name]=target
+              for name,target in targets.items():
+                  target.parent.mkdir(parents=True,exist_ok=True)
+                  exact_regular(root,name)
+                  target.write_bytes(writes[name])
+              (root/ZIP_NAME).unlink()
+              # Only the manifest-approved explicit paths are staged. No git add -A or
+              # wildcard, and both workflow files remain untouched.
+              write_paths=sorted(writes)
+              git(root,"add","--",*write_paths)
+              git(root,"add","-u","--",ZIP_NAME)
+              changed={p.decode("utf-8","strict") for p in git(root,"diff","--cached","--name-only","-z","--no-renames").split(b"\0") if p}
+              require((set(write_paths)-{"README.md"})|{ZIP_NAME}<=changed<=set(write_paths)|{ZIP_NAME},"unexpected staged membership")
+              require(not any(n.startswith(".github/") for n in changed),"attempt to stage workflow")
+              deleted={p.decode("utf-8","strict") for p in git(root,"diff","--cached","--name-only","--diff-filter=D","-z","--no-renames").split(b"\0") if p}
+              require(deleted=={ZIP_NAME},"unexpected staged deletion")
+              for name,b in writes.items():
+                  require(sha((root/name).read_bytes())==sha(b),"post-write byte mismatch")
+              require(sha((root/OFFICIAL).read_bytes())==OFFICIAL_SHA and not (root/ZIP_NAME).exists(),"official workflow or temporary archive status mismatch")
+              require(git(root,"rev-parse","HEAD").decode().strip()==start,"local branch moved unexpectedly")
+              print(f"Exact staged import: {len(writes)} source paths (official workflow unchanged); approved temporary ZIP deleted. Start commit: {start}")
+              return start
+
+          if __name__=="__main__":
+              if len(sys.argv)!=2:fail("specify one clean clone path")
+              stage_import(Path(sys.argv[1]))
+          PY_IMPORT
+          # The importer staged only the explicit reviewed source paths and the
+          # approved archive deletion. Workflow files have not been staged.
+          test -z "$(git -C "$dir" diff --cached --name-only -- .github/workflows)"
+          git -C "$dir" -c core.hooksPath=/dev/null -c 'user.name=github-actions[bot]' -c 'user.email=41898282+github-actions[bot]@users.noreply.github.com' commit -q -m 'Import reviewed Contest Compass V0.7 source'
+          commit="$(git -C "$dir" rev-parse HEAD)"
+          test "$(git -C "$dir" rev-parse HEAD^)" = "$base"
+          test -z "$(git -C "$dir" status --porcelain=v1 --untracked-files=all)"
+          printf 'IMPORT_REPO_DIR=%s\nIMPORT_BASE_COMMIT=%s\nIMPORT_SOURCE_COMMIT=%s\n' "$dir" "$base" "$commit" >> "$GITHUB_ENV"
+          printf 'Local validated import commit: %s\n' "$commit"
+      - name: Push this one validated commit to fixed main (no force)
+        shell: bash
+        env:
+          IMPORT_PUSH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = 'qq274268-dot/Contest-Compass'
+          test "$GITHUB_REF" = 'refs/heads/main'
+          test -n "$IMPORT_PUSH_TOKEN"
+          dir="$IMPORT_REPO_DIR"
+          repo='https://github.com/qq274268-dot/Contest-Compass.git'
+          test "$(git -C "$dir" remote get-url origin)" = "$repo"
+          test "$(git -C "$dir" branch --show-current)" = main
+          test "$(git -C "$dir" rev-parse HEAD)" = "$IMPORT_SOURCE_COMMIT"
+          test "$(git -C "$dir" rev-parse HEAD^)" = "$IMPORT_BASE_COMMIT"
+          test -z "$(git -C "$dir" status --porcelain=v1 --untracked-files=all)"
+          test -z "$(git -C "$dir" diff --name-only "$IMPORT_BASE_COMMIT" "$IMPORT_SOURCE_COMMIT" -- .github/workflows)"
+          # Check remote main without credentials. Normal non-force push also
+          # rejects if another writer changes main in the intervening time.
+          remote_main="$(GIT_TERMINAL_PROMPT=0 git -c credential.helper= ls-remote "$repo" refs/heads/main | cut -f1)"
+          test "$remote_main" = "$IMPORT_BASE_COMMIT"
+          auth="$(mktemp -d "$RUNNER_TEMP/contest-compass-push.XXXXXX")"
+          chmod 700 "$auth"
+          trap 'rm -rf -- "$auth"' EXIT
+          cat > "$auth/askpass" <<'ASKPASS'
+          #!/bin/sh
+          case "$1" in
+            *Username*) printf '%s\n' x-access-token ;;
+            *Password*) printf '%s\n' "$IMPORT_PUSH_TOKEN" ;;
+            *) exit 1 ;;
+          esac
+          ASKPASS
+          chmod 700 "$auth/askpass"
+          # Never put token in URL, command arguments, git config or output.
+          # GitHub token is limited to contents:write in this repository only.
+          GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null GIT_TERMINAL_PROMPT=0 GIT_ASKPASS="$auth/askpass"             git -C "$dir" -c credential.helper= -c core.hooksPath=/dev/null push --porcelain origin HEAD:refs/heads/main
+          unset IMPORT_PUSH_TOKEN
+          remote_after="$(GIT_TERMINAL_PROMPT=0 git -c credential.helper= ls-remote "$repo" refs/heads/main | cut -f1)"
+          test "$remote_after" = "$IMPORT_SOURCE_COMMIT"
+          printf 'Verified public main commit: %s\n' "$remote_after"
+          printf 'Official workflow retained exact; temporary archive removed. Manually delete temporary-source-import.yml.\n'

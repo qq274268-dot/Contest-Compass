@@ -1,0 +1,141 @@
+# Explicit manual dispatch only. No checkout of private material, deployment,
+# provider keys, third-party actions or paid runner. This is NOT a judged pass.
+name: Official scripted conformance (public caller)
+"on":
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: official-scripted-public-caller
+  cancel-in-progress: false
+
+jobs:
+  check-caller:
+    # Public standard hosted runner usage only; never consume private minutes.
+    if: ${{ github.event.repository.private == false }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Run exact official checker and preserve safe exit summary
+        shell: bash
+        run: |
+          set -euo pipefail
+          SITE='https://contest-compass-exchange.qq274268.workers.dev/'
+          REF='287d599e180256b79786e30e5a435ef6de88050e'
+          EXPECTED_CHECKER='0211f66ed71f5febf5d0c182b5d0412cd04ca7fadf4acd75b3943c446ecb956d'
+          EXPECTED_V07_INDEX='730774240588b42a475bd2bc77fa32cd6fdd7ab3e284339584d2ee3726d82b8d'
+          tmp="$(mktemp -d "$RUNNER_TEMP/contest-compass-check.XXXXXX")"
+          trap 'rm -rf -- "$tmp"' EXIT
+          chmod 700 "$tmp"
+          mkdir -m 700 "$tmp/home" "$tmp/runtime" "$tmp/upstream"
+
+          # Standard runner includes Node >=22 and Chrome. Fail instead of installing,
+          # spending or modifying the browser/official checker's security controls.
+          NODE="$(command -v node)"
+          CHROME="$(command -v google-chrome || command -v chromium)"
+          "$NODE" -e 'if (Number(process.versions.node.split(".")[0]) < 22) process.exit(1)'
+          "$NODE" --version
+          "$CHROME" --version
+
+          # No provider keys, GitHub token, private home data, proxy credentials or
+          # normal runner environment reach the official checker or its browser.
+          safeenv=(env -i "PATH=$PATH" "HOME=$tmp/home" "TMPDIR=$tmp/runtime" LANG=C.UTF-8 GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null GIT_TERMINAL_PROMPT=0)
+
+          # Read-only public status check: refuse the run if hosted inference is
+          # enabled or its state cannot be verified. A disabled hosted route may
+          # fail the page check, and that honest outcome must be retained.
+          "${safeenv[@]}" curl -q -fsS --proto '=https' --max-redirs 0 --max-time 15 "${SITE}api/ai/v1/models" -o "$tmp/models.json"
+          python3 - "$tmp/models.json" <<'PY'
+          import json,sys
+          try:
+              cfg=json.load(open(sys.argv[1],encoding="utf-8"))
+              safe=type(cfg.get("configured")) is bool and cfg["configured"] is False
+          except Exception:
+              safe=False
+          if not safe:
+              print("Safety stop: public hosted mode is enabled or status is unverified; no checker executed.")
+              sys.exit(2)
+          print("Public hosted mode reports disabled. No real model request authorized.")
+          PY
+          "${safeenv[@]}" curl -q -fsS --proto '=https' --max-redirs 0 --max-time 15 "$SITE" -o "$tmp/index.html"
+          actual_index="$(sha256sum "$tmp/index.html" | cut -d' ' -f1)"
+          echo "Live caller HTML SHA256: $actual_index"
+          if [[ "$actual_index" == "$EXPECTED_V07_INDEX" ]]; then
+            echo "Live caller HTML matches candidate V0.7 index."
+          else
+            echo "Live caller HTML differs from candidate V0.7 index; this is a test of the served site, not V0.7 proof."
+          fi
+
+          # Fetch only the organizer's public repository at the immutable commit.
+          "${safeenv[@]}" git -C "$tmp/upstream" init -q
+          "${safeenv[@]}" git -C "$tmp/upstream" remote add origin 'https://github.com/cognizant-ai-labs/agentic-web.git'
+          timeout 45s "${safeenv[@]}" git -C "$tmp/upstream" -c credential.helper= fetch -q --depth=1 origin "$REF"
+          "${safeenv[@]}" git -C "$tmp/upstream" checkout -q --detach FETCH_HEAD
+          test "$("${safeenv[@]}" git -C "$tmp/upstream" rev-parse HEAD)" = "$REF"
+          test "$(sha256sum "$tmp/upstream/conformance/check_site.mjs" | cut -d' ' -f1)" = "$EXPECTED_CHECKER"
+          echo "Exact upstream commit: $REF"
+          echo "Exact checker SHA256: $EXPECTED_CHECKER"
+
+          # The official program runs itself, unmodified, with its security guard.
+          # The internal timeout leaves time to record the actual exit even on hang.
+          cd "$tmp/upstream"
+          set +e
+          timeout --signal=TERM --kill-after=10s 390s "${safeenv[@]}" "$NODE" conformance/check_site.mjs "$SITE" --scripted-only --json --chrome "$CHROME" >"$tmp/report.json" 2>"$tmp/report.stderr"
+          checker_exit=$?
+          set -e
+          printf 'Official checker process exit: %s\n' "$checker_exit" | tee -a "$GITHUB_STEP_SUMMARY"
+
+          # Public Actions logs include only allowlisted result fields and hashes.
+          # Never upload/cat the raw JSON, stderr, screenshots, request headers or
+          # browser captures. A report may contain arbitrary site output.
+          set +e
+          python3 - "$tmp/report.json" "$tmp/report.stderr" "$checker_exit" "$SITE" "$REF" "$actual_index" >"$tmp/safe-summary.txt" <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path
+          stdout,stderr,code,site,ref,index=sys.argv[1:]
+          b=Path(stdout).read_bytes()
+          err=Path(stderr).read_bytes()
+          print("## Official checker (scripted-only; not judged conformance)")
+          print(f"- Target: {site}")
+          print(f"- Upstream commit: `{ref}`")
+          print(f"- Live caller HTML SHA256: `{index}`")
+          print(f"- Actual process exit: `{int(code)}`")
+          for label,data in (("stdout JSON",b),("stderr",err)):
+              print(f"- {label} bytes: {len(data)}; SHA256: `{hashlib.sha256(data).hexdigest()}`")
+          ids=set("site.url site.https manifest.read manifest.cors manifest.networks manifest.router manifest.peer_policy links.read network.read network.cors network.parse network.data_only network.agents network.front_agent network.model network.references network.peers network.grounded network.private_context network.coded_tools files.secrets runtime.reference page.runs page.model page.grounded page.asks page.partner page.key".split())
+          statuses={"pass","fail","review","warn","info"}
+          try:
+              report=json.loads(b)
+              if type(report) is not dict:
+                  raise ValueError()
+              result=report.get("result")
+              print("- Official script result: "+(result if result in ("PASS","FAIL") else "UNRECOGNIZED"))
+              page=report.get("page")
+              print("- Browser page check ran: "+("yes" if isinstance(page,dict) and page.get("ran") is True else "no"))
+              print("- Browser page error reported: "+("yes" if isinstance(page,dict) and page.get("error") is not None else "no"))
+              print("- Retriable according to checker: "+("yes" if report.get("retry") is True else "no"))
+              print("\n| Check | Status |\n|---|---|")
+              for item in report.get("checks",[]):
+                  if type(item) is dict and item.get("id") in ids and item.get("status") in statuses:
+                      print(f"| {item['id']} | {item['status']} |")
+          except Exception:
+              category=("runner-interface-error" if b"uv_interface_addresses" in err else "timeout" if int(code)==124 else "unparsed-or-missing-report")
+              print(f"- Report unavailable/unparsed; safe failure category: {category}. No site verdict inferred.")
+          print("\nReal provider call intentionally skipped; no formal judged pass asserted.")
+          PY
+          summary_exit=$?
+          set -e
+          if [[ "$summary_exit" == 0 ]]; then
+            cat "$tmp/safe-summary.txt" | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            echo "Safe report extraction failed; actual checker exit is recorded above." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+          # Preserve official failure/timeout exit rather than hiding a red run.
+          if [[ "$checker_exit" != 0 ]]; then
+            exit "$checker_exit"
+          fi
+          if [[ "$summary_exit" != 0 ]]; then
+            exit 3
+          fi
