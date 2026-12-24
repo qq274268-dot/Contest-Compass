@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "scope": "Source publication candidate file identity; manifest excludes itself",
-  "implementationVersion": "V0.7",
+  "scope": "Detached public source candidate file identity; manifest excludes itself; actual served site separately verified",
+  "implementationVersion": "V0.8.1",
   "normativeOpeningSpec": "e4a8727d5c6807233b8976f28494bbdac7bc1c6e",
   "actualReferenceRuntime": "287d599e180256b79786e30e5a435ef6de88050e",
   "officialChecker": "287d599e180256b79786e30e5a435ef6de88050e",
-  "deployFilesExact": 118,
+  "deployFilesExact": 122,
   "files": {
     ".github/workflows/official-scripted-conformance.yml": {
-      "bytes": 8213,
-      "sha256": "e517447b6c25c2feff1673ff877d60295bcdd0aaf885c28b1cbefc793a5b7c7b"
+      "bytes": 8464,
+      "sha256": "56596c1beef378f57c42bdbcc9ed91b39b4166e477e50132037f9007774561db"
     },
     ".gitignore": {
       "bytes": 132,
@@ -20,12 +20,12 @@
       "sha256": "a432661e855a125d38a7503bd7360183a7bcbec36c0d40508245aa87e0527e64"
     },
     "README.md": {
-      "bytes": 7674,
-      "sha256": "f969b08d7961e124c17810ed466641f8f03c4eec338ef7a231b3ca4a2d31b187"
+      "bytes": 9100,
+      "sha256": "e0b670edd6d595237b05377eb0317cb203de9ad8ecead8ad1285a0693348f0d2"
     },
     "SOURCES.md": {
-      "bytes": 2855,
-      "sha256": "d48a90d20581c5716e2201d6fa2b29420c25236d4f2e3f25fdfdca568f61ab40"
+      "bytes": 3487,
+      "sha256": "b638aef51b250c64177e1ddf678adaf45133f2e03649279edf07c4070aae64b0"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 4066,
@@ -40,8 +40,16 @@
       "sha256": "de367f71c584f143ff6a77ea00804b4a34947ad4ea5c1c0e3bb0ae1346656783"
     },
     "deploy/caller/public/agent-manifest.json": {
-      "bytes": 714,
-      "sha256": "abded1f46f07f0f7f8f254d6352f726b88ff31f846cb7568cf871297967441ff"
+      "bytes": 900,
+      "sha256": "9bc303435f150f7075e73aac233ab01a1865b89684986f1a213b615b912c0db1"
+    },
+    "deploy/caller/public/byok-session.js": {
+      "bytes": 28343,
+      "sha256": "d67ceb853c55aef6b13d42112fc097a50e162f264c4bc872de77185ec6dd1c19"
+    },
+    "deploy/caller/public/byok-source-policy.js": {
+      "bytes": 8040,
+      "sha256": "93850a8423bbf575f3c1679393ab210f617f6bbf8e6d19f88d54b429594840ac"
     },
     "deploy/caller/public/composer.js": {
       "bytes": 2241,
@@ -52,20 +60,28 @@
       "sha256": "c37d422d061727cc58c08decd11a68da52b75966452760e7187ffb43bfc96848"
     },
     "deploy/caller/public/exchange.js": {
-      "bytes": 23355,
-      "sha256": "036589a62663c2ab88c75145e83603f17b9308ef9a020b3ec2cb98d8058a6f41"
+      "bytes": 31810,
+      "sha256": "c1691ecf782808ff66a5fa5985d98646c23b37ccdf6bf07d88122e0ebd90de68"
     },
     "deploy/caller/public/index.html": {
-      "bytes": 16689,
-      "sha256": "730774240588b42a475bd2bc77fa32cd6fdd7ab3e284339584d2ee3726d82b8d"
+      "bytes": 18784,
+      "sha256": "b863796ba5df6423d7f4fb52369be69d2fa3edf5fc2044e8e05b2d700237a5be"
     },
     "deploy/caller/public/links.json": {
       "bytes": 60,
       "sha256": "4a15645f0b418edc34576692a6fc73da133189ef754b2720548e8189c4a7108f"
     },
+    "deploy/caller/public/request-policy.js": {
+      "bytes": 5304,
+      "sha256": "5b760a85035ef2102f3c785b4f1c136e12e9244a10b7ff5929b5419d6077edc8"
+    },
+    "deploy/caller/public/request-policy.json": {
+      "bytes": 2464,
+      "sha256": "a7b783b9491f12b97937e9ce56cc12e731bada7c3b64b19650180536d6b7df3a"
+    },
     "deploy/caller/public/requester.network.json": {
-      "bytes": 1066,
-      "sha256": "df3a744e5594e483bff6e5203fe024eeb50c3285d1f3086b7781686c567f67e4"
+      "bytes": 1446,
+      "sha256": "0d146349d516fc0ec1f0ebded8b538c034664fb3865c7a7a0dc6daafde56eb43"
     },
     "deploy/caller/public/runtime/LICENSE.txt": {
       "bytes": 10173,
@@ -224,8 +240,8 @@
       "sha256": "7af171a63243d1dc9257f40c234c4a67760898505f37ffcae18474cec3d64361"
     },
     "deploy/caller/worker.mjs": {
-      "bytes": 27440,
-      "sha256": "b5abf9c7e359d80b8baf76a01336b0f897094d8195ea12638ca6817f2546aed8"
+      "bytes": 28701,
+      "sha256": "d4c5e6ec543253f52533cf4c02cc1d9f7e27352586e672e2b8d3ab9d4f4ef21a"
     },
     "deploy/caller/wrangler.jsonc": {
       "bytes": 715,
