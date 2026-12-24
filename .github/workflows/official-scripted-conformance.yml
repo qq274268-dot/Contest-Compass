@@ -25,7 +25,8 @@ jobs:
           SITE='https://contest-compass-exchange.qq274268.workers.dev/'
           REF='287d599e180256b79786e30e5a435ef6de88050e'
           EXPECTED_CHECKER='0211f66ed71f5febf5d0c182b5d0412cd04ca7fadf4acd75b3943c446ecb956d'
-          EXPECTED_V07_INDEX='730774240588b42a475bd2bc77fa32cd6fdd7ab3e284339584d2ee3726d82b8d'
+          EXPECTED_V081_INDEX='b863796ba5df6423d7f4fb52369be69d2fa3edf5fc2044e8e05b2d700237a5be'
+          PREVIOUS_V07_INDEX='730774240588b42a475bd2bc77fa32cd6fdd7ab3e284339584d2ee3726d82b8d'
           tmp="$(mktemp -d "$RUNNER_TEMP/contest-compass-check.XXXXXX")"
           trap 'rm -rf -- "$tmp"' EXIT
           chmod 700 "$tmp"
@@ -62,10 +63,12 @@ jobs:
           "${safeenv[@]}" curl -q -fsS --proto '=https' --max-redirs 0 --max-time 15 "$SITE" -o "$tmp/index.html"
           actual_index="$(sha256sum "$tmp/index.html" | cut -d' ' -f1)"
           echo "Live caller HTML SHA256: $actual_index"
-          if [[ "$actual_index" == "$EXPECTED_V07_INDEX" ]]; then
-            echo "Live caller HTML matches candidate V0.7 index."
+          if [[ "$actual_index" == "$EXPECTED_V081_INDEX" ]]; then
+            echo "Live caller HTML matches candidate V0.8.1 index."
+          elif [[ "$actual_index" == "$PREVIOUS_V07_INDEX" ]]; then
+            echo "Live caller HTML matches previous V0.7 index; not V0.8.1 proof."
           else
-            echo "Live caller HTML differs from candidate V0.7 index; this is a test of the served site, not V0.7 proof."
+            echo "Live caller HTML differs from both known indexes; this is a test of the served site, not V0.8.1 proof."
           fi
 
           # Fetch only the organizer's public repository at the immutable commit.
