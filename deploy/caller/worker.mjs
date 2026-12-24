@@ -1,6 +1,7 @@
 // Narrow publisher-funded public evidence route. No arbitrary upstream requests.
 // This module is tested offline with an explicitly branded fixture binding.
 import {DIGEST,EVENTS,ORIGINS} from './canonical.mjs';
+import {expectedRequestBasis,TOOL_NAME as LOCAL_BASIS_TOOL} from './public/request-policy.js';
 export const MODEL='@cf/openai/gpt-oss-20b';
 // MODEL is the immutable published graph's wire selector, not the provider label.
 // The actual upstream model is separately bound, verified and returned in SSE.
@@ -21,7 +22,7 @@ const subset=(o,ks)=>plain(o)&&Object.keys(o).every(k=>ks.includes(k));
 const safe=(s,n)=>typeof s==='string'&&enc.encode(s).length<=n;
 const stable=o=>JSON.stringify(o,(_,v)=>plain(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
 const fail=(message,status=400)=>{throw Object.assign(new Error(message),{status})};
-const stageNames=['contest_compass','compliance_review','website_read_rule_evidence'];
+const stageNames=['contest_compass','compliance_review','website_read_rule_evidence',LOCAL_BASIS_TOOL];
 const stageFor=n=>stageNames.includes(n)?n:null;
 const reqText=(event,digest)=>'CC-EVIDENCE/1 event='+event+' digest='+digest;
 export function parseMarker(raw){
@@ -32,7 +33,7 @@ export function parseMarker(raw){
 const completeTag=(id,known)=>'CC-VERIFIED-READ/1 event='+id+' prior='+known+' current='+DIGEST;
 function toolArgs(stage,request){
  const {id,known,marker}=request;
- return stage==='website_read_rule_evidence'?{id,knownDigest:known}:{request:marker};
+ return stage==='website_read_rule_evidence'||stage===LOCAL_BASIS_TOOL?{id,knownDigest:known}:{request:marker};
 }
 function validateCallArgs(stage,request,raw){
  let a;try{a=JSON.parse(raw)}catch{fail('Tool arguments must be JSON.')}
@@ -40,7 +41,7 @@ function validateCallArgs(stage,request,raw){
 }
 function schema(stage,request){
  const a=toolArgs(stage,request);
- return {type:'function',function:{name:stage,description:stage==='website_read_rule_evidence'?'Read exact reviewed public event evidence from peer.':'Delegate the exact public evidence request.',parameters:{type:'object',properties:Object.fromEntries(Object.entries(a).map(([k,v])=>[k,{type:'string',enum:[v]}])),required:Object.keys(a),additionalProperties:false}}};
+ return {type:'function',function:{name:stage,description:stage===LOCAL_BASIS_TOOL?'Read the local published request policy for this exact event and ledger version; no peer contact or organizer evidence.':stage==='website_read_rule_evidence'?'Read exact reviewed public event evidence from peer.':'Delegate the exact public evidence request.',parameters:{type:'object',properties:Object.fromEntries(Object.entries(a).map(([k,v])=>[k,{type:'string',enum:[v]}])),required:Object.keys(a),additionalProperties:false}}};
 }
 function parseJson(s,label){
  try{return JSON.parse(s)}catch{fail(label+' is not valid JSON.')}
@@ -49,7 +50,9 @@ function validateReceipt(stage,request,raw){
  if(!safe(raw,21000))fail('Prior tool result too large.');
  let val;
  try{val=JSON.parse(raw)}catch{fail('No verified successful tool receipt; use deterministic mode.',409)}
- if(stage==='website_read_rule_evidence'){
+ if(stage===LOCAL_BASIS_TOOL){
+  if(val?.status!=='succeeded'||val?.action!==ORIGINS.caller+'/requester#inspect_public_request'||stable(val.result)!==stable(expectedRequestBasis(toolArgs(stage,request))))fail('Local published request basis is missing or mismatched.',409);
+ }else if(stage==='website_read_rule_evidence'){
   if(val?.status!=='succeeded'||val?.action!==ORIGINS.peer+'/contest_compass#read_rule_evidence'){
    // Action reference always ends with the expected action and belongs to exact peer origin.
    let u;try{u=new URL(val?.action)}catch{}
@@ -78,22 +81,32 @@ async function boundedBody(req){
  return parseJson(txt,'Request');
 }
 export function validateBody(b){
- if(!subset(b,['model','messages','stream','tools','tool_choice'])||b.model!==MODEL||b.stream!==true||b.tool_choice!=='auto'||!Array.isArray(b.tools)||b.tools.length!==1||!Array.isArray(b.messages)||b.messages.length>MAX_MESSAGES)fail('Unsupported model, request format or tool set.');
- const t=b.tools[0];if(!exactly(t,['type','function'])||t.type!=='function'||!subset(t.function,['name','description','parameters'])||!stageFor(t.function.name)||!safe(t.function.description,2000)||!plain(t.function.parameters))fail('Tool is not part of the public exchange graph.');
- const stage=t.function.name,m=b.messages;
- if((m.length!==2&&m.length!==4)||!exactly(m[0],['role','content'])||m[0].role!=='system'||!safe(m[0].content,8192)||!exactly(m[1],['role','content'])||m[1].role!=='user')fail('Only one fixed query and one possible tool result are supported.');
- const request=parseMarker(m[1].content);let final=false;
- if(m.length===4){
-  const as=m[2],out=m[3];
+ if(!subset(b,['model','messages','stream','tools','tool_choice'])||b.model!==MODEL||b.stream!==true||b.tool_choice!=='auto'||!Array.isArray(b.tools)||![1,2].includes(b.tools.length)||!Array.isArray(b.messages)||b.messages.length>MAX_MESSAGES)fail('Unsupported model, request format or tool set.');
+ for(const t of b.tools)if(!exactly(t,['type','function'])||t.type!=='function'||!subset(t.function,['name','description','parameters'])||!stageFor(t.function.name)||!safe(t.function.description,2000)||!plain(t.function.parameters))fail('Tool is not part of the public exchange graph.');
+ const names=b.tools.map(t=>t.function.name),m=b.messages;
+ const top=names.length===2&&new Set(names).size===2&&names.includes(LOCAL_BASIS_TOOL)&&names.includes('contest_compass');
+ const nested=names.length===1&&['compliance_review','website_read_rule_evidence'].includes(names[0]);
+ if(!top&&!nested)fail('Unsupported public graph tool set.');
+ if(!(top?[2,4,6]:[2,4]).includes(m.length)||!exactly(m[0],['role','content'])||m[0].role!=='system'||!safe(m[0].content,8192)||!exactly(m[1],['role','content'])||m[1].role!=='user')fail('Only the bounded public query and ordered tool results are supported.');
+ const request=parseMarker(m[1].content);
+ const checkPair=(stage,i)=>{
+  const as=m[i],out=m[i+1];
   if(!exactly(as,['role','content','tool_calls'])||as.role!=='assistant'||!(as.content===null||safe(as.content,1000))||!Array.isArray(as.tool_calls)||as.tool_calls.length!==1)fail('Invalid assistant tool message.');
   const call=as.tool_calls[0];
-  if(!exactly(call,['id','type','function'])||call.type!=='function'||!safe(call.id,128)||!exactly(call.function,['name','arguments'])||call.function.name!==stage||!safe(call.function.arguments,1024))fail('Unexpected tool call.');
+  if(!exactly(call,['id','type','function'])||call.type!=='function'||!safe(call.id,128)||!exactly(call.function,['name','arguments'])||call.function.name!==stage||!safe(call.function.arguments,1024))fail('Unexpected or out-of-order tool call.');
   validateCallArgs(stage,request,call.function.arguments);
   if(!exactly(out,['role','tool_call_id','name','content'])||out.role!=='tool'||out.name!==stage||out.tool_call_id!==call.id)fail('Unmatched tool receipt.');
-  validateReceipt(stage,request,out.content);final=true;
+  validateReceipt(stage,request,out.content);
+ };
+ if(top){
+  if(m.length>=4)checkPair(LOCAL_BASIS_TOOL,2);
+  if(m.length===6){checkPair('contest_compass',4);if(m[2].tool_calls[0].id===m[4].tool_calls[0].id)fail('Repeated tool call identifier.');}
+  return {stage:m.length===2?LOCAL_BASIS_TOOL:'contest_compass',request,final:m.length===6};
  }
- return {stage,request,final};
+ if(m.length===4)checkPair(names[0],2);
+ return {stage:names[0],request,final:m.length===4};
 }
+
 export function providerInput(v){
  // No original prompts, custom descriptions, schema fields, tool contents,
  // identifiers, secrets, URLs chosen by visitor or unsolicited data forwarded.
