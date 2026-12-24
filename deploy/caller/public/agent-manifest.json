@@ -5,13 +5,14 @@
       "name": "requester",
       "front_man": "requester",
       "hocon": "./requester.network.json",
-      "description": "Fixed public evidence query to independent origin; confirmation before peer contact."
+      "description": "Verify local allowlisted request basis; then query peer evidence after explicit permission."
     }
   ],
   "llm_router": {
     "base_url": "https://contest-compass-exchange.qq274268.workers.dev/api/ai/v1",
     "mock": false,
-    "publisher_funded": true
+    "publisher_funded": true,
+    "byok_router": "https://api.openai.com/v1"
   },
   "allowed_peers": [
     "https://contest-compass-evidence.qq274268.workers.dev"
@@ -23,6 +24,13 @@
     "mode": "static",
     "self_contained_runtime": true,
     "browser_mock": false,
-    "direct_byok": false
+    "direct_byok": true
+  },
+  "actions": {
+    "version": 1,
+    "module": "./request-policy.js",
+    "agentTools": [
+      "inspect_public_request"
+    ]
   }
 }

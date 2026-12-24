@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "description": "Portable evidence request from independent browser origin"
+    "description": "Verify local published request basis, then read portable evidence from separate origin"
   },
   "llm_config": {
     "model_name": "@cf/openai/gpt-oss-20b"
   },
-  "max_steps": 2,
+  "max_steps": 3,
   "tools": [
     {
       "name": "requester",
@@ -24,11 +24,16 @@
           "additionalProperties": false
         }
       },
-      "instructions": "Ask exactly one known public event from the peer registry after explicit permission. Use the single supplied read-only tool. Preserve exact CC-EVIDENCE/1 request, event ID and digest. Never transmit private data. Summaries are advisory; no organizer approval.",
-      "max_steps": 2,
+      "instructions": "Call website_inspect_public_request first with exact event ID and caller digest from CC-EVIDENCE/1. It verifies local publisher policy bytes, not organizer evidence. Only after its successful read, call contest_compass exactly once with the unchanged public marker. This requires explicit visitor permission before peer contact. Preserve the distinction between local policy and verified remote evidence; summaries are advisory. Never transmit private data.",
+      "max_steps": 3,
       "tools": [
+        "website_inspect_public_request",
         "https://contest-compass-evidence.qq274268.workers.dev/contest_compass"
       ]
+    },
+    {
+      "name": "website_inspect_public_request",
+      "toolbox": "website_inspect_public_request"
     }
   ]
 }
